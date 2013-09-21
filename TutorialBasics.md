@@ -99,14 +99,14 @@ http://www.wolinlabs.com/blog/linux.stm32.discovery.gcc.html
 http://fun-tech.se/stm32/
 http://www.triplespark.net/elec/pdev/arm/stm32.html (beware they're using JTAG )
 
-The emulator
+# The emulator
 
 To run the emulator under linux, you'll need build-essential and libsdl1.2-devel
 
 The emulator also exposes the same functions defined in kernel.h with the emulator.
 Which means that the same game can be compiled with the emulator or on the board - up to a certain point ...
 
-Discovering the Kernel
+# Discovering the Kernel
 
 first, ensure your toolkit is all OK and that you can upload a premade game, or that the emulator is present.
 
