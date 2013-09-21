@@ -22,9 +22,9 @@ There, we will be reading the joystick and updating two variables x and y.
  * a global variable "gamepad1"
   the gamepad is simply an uint16, with 1 bit for each button. There are macros to check if a key is pressed or not.
 
-* a void game_line (void) callback
-* uint16_t draw_buffer[641]
-* line : an int
+ * a void game_line (void) callback
+ * uint16_t draw_buffer[641]
+ * line : an int
 
 The callback is called before each line is blit on the screen. You should draw each line (everytime) by blitting your screen line to the buffer, being given a line number (from 0 to 479). You have ~5k cycles to blit your graphics.
  draw_buffer is the buffer of 640 uint16 pixels to draw the line on, and an int to know which line we will be drawing (from 0 to 479).
