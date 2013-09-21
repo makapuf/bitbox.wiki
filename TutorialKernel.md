@@ -41,9 +41,9 @@ Now, we're going to examine the test_kernel program. It will just provide a samp
 Feel free to experiment with it by modifying it.
 
 We're importing the bitbox kernel and common libraries.
-```C
-    #include <kernel.h>
-    #include <string.h> // memset
+```c
+#include <kernel.h>
+#include <string.h> // memset
 ```
 
 Then, we're declaring two variables x and y to track the cursor position
@@ -59,45 +59,45 @@ The game_init will be simple as we won't use it !
 
 In the game_frame callback, we're going to manage the cursor movement, based on the PRESSED macros.
 
-```C
-    void game_frame()
-    {
-        if (PRESSED(up) && y>-240) y--;
-        if (PRESSED(down) && y<240) y++;
-        if (PRESSED(left) && x>-320) x--;
-        if (PRESSED(right) && x<320) x++;
-    } // simple, uh ?
+```c
+void game_frame()
+{
+    if (PRESSED(up) && y>-240) y--;
+    if (PRESSED(down) && y<240) y++;
+    if (PRESSED(left) && x>-320) x--;
+    if (PRESSED(right) && x<320) x++;
+} // simple, uh ?
 ```
 
 and now that our scene is ready (ie we have x and y :) we will display it : that's for the game_line callback which will be outputting VGA lines.
-```C
-    void game_line()
-    // called from VGA kernel
-    {   
-        // clear the line with a repeating red/black gradient
-        for (int i=0;i<640;i++) draw_buffer[i] = line%0x0f; 
+```c
+void game_line()
+// called from VGA kernel
+{   
+    // clear the line with a repeating red/black gradient
+    for (int i=0;i<640;i++) draw_buffer[i] = line%0x0f; 
 
-        draw_buffer[640]=0; // force pixel after screen to black.
-   
-        // first oblique line (behind)
-        for (int i=0;i<128;i++)
-            draw_buffer[line+i] = (i/8)<<4;
+    draw_buffer[640]=0; // force pixel after screen to black.
 
-        // square "effect"
-        if ((line-frame*2)%128 <64)
-            for (int i=200;i<200+256;i++)
-                draw_buffer[i]|=0x777; // you can modify the buffer
+    // first oblique line (behind)
+    for (int i=0;i<128;i++)
+        draw_buffer[line+i] = (i/8)<<4;
 
-        // second oblique line (front)
-        for (int i=0;i<64;i++)
-            draw_buffer[640-line-i] = (i/4)<<8;
+    // square "effect"
+    if ((line-frame*2)%128 <64)
+        for (int i=200;i<200+256;i++)
+            draw_buffer[i]|=0x777; // you can modify the buffer
 
-        // display gamepad state as an inverse video point
-        if (line==200+y)
-        {
-            draw_buffer[320+x]^=0xfff;
-        }
+    // second oblique line (front)
+    for (int i=0;i<64;i++)
+        draw_buffer[640-line-i] = (i/4)<<8;
+
+    // display gamepad state as an inverse video point
+    if (line==200+y)
+    {
+        draw_buffer[320+x]^=0xfff;
     }
+}
 ```
 please compile it with make and seethe result on a SDL window or upload it on the bitbox : your first program is finished !
 
