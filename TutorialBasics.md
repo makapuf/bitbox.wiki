@@ -34,6 +34,8 @@ Uploading using SWD debug interface
 
 You will need a stlinkv2-compatible discovery boad for that. Those can be inexpensive boards from ST, useful for experimenting with STM MCUs. (not necesserily an stm32f4 one)
 
+[image of the board in debugging mode](IMG_5103b.jpg)
+
 Connect the 4-pin SWD interface to the SWD interface of bitbox and the power from the Discovery to your board. Beware that the connexions on the bitbox are (as rev 0.1) gnd-IO-Clk-Vcc, while the connectors on the Discovery are Vdd, CLK, Gnd, IO.
 
 Disconnect the two jumpers on the Discovery to let it program the bitbox instead of the embedded microcontroller.
