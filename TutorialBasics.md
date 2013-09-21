@@ -10,8 +10,6 @@ Then, we're going to install a cross compilator, namely a version of GCC running
 
 For ubuntu, there's even a PPA which tracks the project for us. Spoiled, I tell you.
 
-
-
 First, install some development tools ; open a terminal and input
 
     sudo apt-get install build-essentials
@@ -30,16 +28,16 @@ The main files are under lib and headers, and each application has its own subdi
 Congratulations, you just built your first bitbox application !
 
 ## Uploading
-To uploading to the board, you can use a stlink debug interface (main option now) or directly to the board using USB dfu protocol.
+To upload to the board, you can use a stlink debug interface (main option now) or directly to the board using USB dfu protocol.
 Uploading using SWD debug interface
-Hardware setup 
+### Hardware setup 
 
 You will need a stlinkv2-compatible discovery boad for that. Those can be inexpensive boards from ST, useful for experimenting with STM MCUs. (not necesserily an stm32f4 one)
 
 Connect the 4-pin SWD interface to the SWD interface of bitbox and the power from the Discovery to your board. Beware that the connexions on the bitbox are (as rev 0.1) gnd-IO-Clk-Vcc, while the connectors on the Discovery are Vdd, CLK, Gnd, IO.
 
 Disconnect the two jumpers on the Discovery to let it program the bitbox instead of the embedded microcontroller.
-## Software setup
+### Software setup
   * first, download stlink from texane (https://github.com/texane/stlink), compile it & install it.
   * use st-flash to flash the binary file to SRAM or Flash
 
