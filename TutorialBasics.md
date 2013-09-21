@@ -162,7 +162,7 @@ volatile int x,y;
 
 The game_init will be simple as we won't use it !
 
-void game_init()  {}
+    void game_init()  {}
 
 In the game_frame callback, we're going to manage the cursor movement, based on the PRESSED macros.
 
@@ -178,33 +178,33 @@ In the game_frame callback, we're going to manage the cursor movement, based on 
 
 and now that our scene is ready (ie we have x and y :) we will display it : that's for the game_line callback which will be outputting VGA lines.
 
-void game_line()
-// called from VGA kernel
-{   
-    // clear the line with a repeating red/black gradient
-    for (int i=0;i<640;i++) draw_buffer[i] = line%0x0f; 
+    void game_line()
+    // called from VGA kernel
+    {   
+        // clear the line with a repeating red/black gradient
+        for (int i=0;i<640;i++) draw_buffer[i] = line%0x0f; 
 
-    draw_buffer[640]=0; // force pixel after screen to black.
+        draw_buffer[640]=0; // force pixel after screen to black.
    
-    // first oblique line (behind)
-    for (int i=0;i<128;i++)
-        draw_buffer[line+i] = (i/8)<<4;
+        // first oblique line (behind)
+        for (int i=0;i<128;i++)
+            draw_buffer[line+i] = (i/8)<<4;
 
-    // square "effect"
-    if ((line-frame*2)%128 <64)
-        for (int i=200;i<200+256;i++)
-            draw_buffer[i]|=0x777; // you can modify the buffer
+        // square "effect"
+        if ((line-frame*2)%128 <64)
+            for (int i=200;i<200+256;i++)
+                draw_buffer[i]|=0x777; // you can modify the buffer
 
-    // second oblique line (front)
-    for (int i=0;i<64;i++)
-        draw_buffer[640-line-i] = (i/4)<<8;
+        // second oblique line (front)
+        for (int i=0;i<64;i++)
+            draw_buffer[640-line-i] = (i/4)<<8;
 
-    // display gamepad state as an inverse video point
-    if (line==200+y)
-    {
-        draw_buffer[320+x]^=0xfff;
+        // display gamepad state as an inverse video point
+        if (line==200+y)
+        {
+            draw_buffer[320+x]^=0xfff;
+        }
     }
-}
 
 please compile it with make and seethe result on a SDL window or upload it on the bitbox : your first program is finished !
 
