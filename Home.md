@@ -1,6 +1,6 @@
 Welcome to the bitbox wiki!
 
-![[logo2_small.png]]
+![logo](logo2_small.jpg)
 
 Here are some tutorials to start with Bitbox programming : 
 
