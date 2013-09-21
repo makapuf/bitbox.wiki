@@ -106,3 +106,4 @@ To compile your project with the emulator under linux, you'll need build-essenti
 The emulator also exposes the same functions defined in kernel.h with the emulator.
 Which means that the same game can be compiled with the emulator or on the board - up to a certain point ...
 
+What next ? You can proceed to (beginning to use the kernel)[TutorialKernel]
