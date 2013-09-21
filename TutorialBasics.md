@@ -99,7 +99,7 @@ http://www.triplespark.net/elec/pdev/arm/stm32.html (beware they're using JTAG )
 
 # The emulator
 
-To run the emulator under linux, you'll need build-essential and libsdl1.2-devel
+To compile your project with the emulator under linux, you'll need build-essential and libsdl1.2-devel
 
 The emulator also exposes the same functions defined in kernel.h with the emulator.
 Which means that the same game can be compiled with the emulator or on the board - up to a certain point ...
