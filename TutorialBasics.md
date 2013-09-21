@@ -11,12 +11,12 @@ Then, we're going to install a cross compilator, namely a version of GCC running
 For ubuntu, there's even a PPA which tracks the project for us. Spoiled, I tell you.
 
 First, install some development tools ; open a terminal and input
-
+```bash
     sudo apt-get install build-essentials
     sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
     sudo apt-get update
     sudo apt-get install gcc-arm-none-eabi
-
+```
 
 # Testing the compilation
 

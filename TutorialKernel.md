@@ -41,9 +41,10 @@ Now, we're going to examine the test_kernel program. It will just provide a samp
 Feel free to experiment with it by modifying it.
 
 We're importing the bitbox kernel and common libraries.
-
+```C
     #include <kernel.h>
     #include <string.h> // memset
+```
 
 Then, we're declaring two variables x and y to track the cursor position
 
@@ -58,7 +59,7 @@ The game_init will be simple as we won't use it !
 
 In the game_frame callback, we're going to manage the cursor movement, based on the PRESSED macros.
 
-
+```C
     void game_frame()
     {
         if (PRESSED(up) && y>-240) y--;
@@ -66,10 +67,10 @@ In the game_frame callback, we're going to manage the cursor movement, based on 
         if (PRESSED(left) && x>-320) x--;
         if (PRESSED(right) && x<320) x++;
     } // simple, uh ?
-
+```
 
 and now that our scene is ready (ie we have x and y :) we will display it : that's for the game_line callback which will be outputting VGA lines.
-
+```C
     void game_line()
     // called from VGA kernel
     {   
@@ -97,7 +98,7 @@ and now that our scene is ready (ie we have x and y :) we will display it : that
             draw_buffer[320+x]^=0xfff;
         }
     }
-
+```
 please compile it with make and seethe result on a SDL window or upload it on the bitbox : your first program is finished !
 
 
