@@ -85,7 +85,7 @@ The program can be found in the SDK examples.
 
 Here is it in its entirety: 
  - Makefile
-
+```
     NO_USB=1
     NO_SDCARD=1
     # See lib/simple.h for modes
@@ -94,9 +94,9 @@ Here is it in its entirety:
     GAME_C_FILES = $(NAME).c
     # see this file for options
     include $(BITBOX)/lib/bitbox.mk
-
+```
  - test_simple_graph.c
-
+```
     #include <stdlib.h> // rand
     #include "simple.h"
  
@@ -110,7 +110,7 @@ Here is it in its entirety:
                 rand()%SCREEN_W, rand()%SCREEN_H,
                 rand()%(1<<BPP));
     }
-
+```
  - Result
 
 ![](http://3.bp.blogspot.com/-_jgeSPab3ME/VGJHtrXq1xI/AAAAAAAAALg/qQ8HgVNv6Gw/s320/screenshot_simple.png)
