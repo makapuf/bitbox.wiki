@@ -27,7 +27,8 @@ mode | type      | colors | resolution | VRAM    | kernel mode   |
 
 
 *text modes 0 and 1 are only B&W (well, whatever you define as palette 0 and 1). Modes 10 and 11 use a 256 entry palette of u16 fg / u16 bg attributes. Beware that using mode 11 (really stretching the harwdare) with too much color changes per line might create dark lines.
-Palette
+
+## Palettes
 
 All modes use a palette of u16. Set the color by setting a 0rrrrrgggggbbbbb 15- bit word entry in the palette array. By example, to assign a bright red color to color index 4 (zero-based), just set
 
@@ -56,16 +57,13 @@ Examples
 Example to draw the ASCII table :
 
     #define SCREEN_W 132
-
     for (int i=0;i<256;i++)
-
-      vram[(i/16)*SCREEN_W + i%16]=i;
+        vram[(i/16)*SCREEN_W + i%16]=i;
 
 
 Feel free to use memcpy / memset also (strcpy writes a zero character after the string)
 
     char *my_str = "Bitbox rules";
-
     memcpy(&vram[4*132+13], my_str,strlen(my_str));
 
 ## Graphical modes : 2-5
@@ -73,9 +71,7 @@ Feel free to use memcpy / memset also (strcpy writes a zero character after the 
 Graphical mode map linearly pixels (color indexes) to bits in memory, ie to set a pixel as color 1 (defined in the palette) on coordinates 100,50 with mode 2, use
 
     extern uint32_t vram;
-
     // set a bit on the bit array of pixels, made of 32bit words
-
     vram[(50*800+100)/32] |= 1<<(100%32); 
 
 
@@ -83,14 +79,13 @@ or just use the draw_pixel or draw_line functions (of course to fill/copy a bunc
 
     draw_pixel(100,100,1);
 
-
 ## Example program 
 
 The program can be found in the SDK examples. 
 
 Here is it in its entirety: 
  - Makefile
-   
+
     NO_USB=1
     NO_SDCARD=1
     # See lib/simple.h for modes
