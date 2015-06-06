@@ -85,7 +85,7 @@ The program can be found in the SDK examples.
 
 Here is it in its entirety: 
  - Makefile
-```
+```Makefile
     NO_USB=1
     NO_SDCARD=1
     # See lib/simple.h for modes
@@ -96,7 +96,7 @@ Here is it in its entirety:
     include $(BITBOX)/lib/bitbox.mk
 ```
  - test_simple_graph.c
-```
+```C
     #include <stdlib.h> // rand
     #include "simple.h"
  
