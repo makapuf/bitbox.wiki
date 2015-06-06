@@ -8,24 +8,37 @@ SDK
 GAMES
 =====
 
-* https://github.com/makapuf/bitbox-jump
-* https://github.com/makapuf/bitbox-bdash	Boulder Dash
-* https://github.com/makapuf/bitbox-2048
-* https://github.com/makapuf/bitbox-fire	Game&Watch style Fire
-* https://github.com/makapuf/bitbox-polar
-* https://github.com/pulkomandy/beamracer_btbx	Outrun style racing
-* https://github.com/lowagner/bitbox-mmat
-* https://github.com/ludrao/bitbox-bomberman
+* Jump, try to jump as high as you can, even into space:  
+https://github.com/makapuf/bitbox-jump
+* Boulder Dash clone, mine those gems (and mind the boulders):  
+https://github.com/makapuf/bitbox-bdash
+* 2048 clone:  
+https://github.com/makapuf/bitbox-2048
+* Game&Watch style Fire:  
+https://github.com/makapuf/bitbox-fire
+* Polarity clone, opposites attract and like charges repel:  
+https://github.com/makapuf/bitbox-polar
+* WIP Outrun style racing:    
+https://github.com/pulkomandy/beamracer_btbx	
+* Memory matrix, memorize rows and columns of colors to put them back:
+https://github.com/lowagner/bitbox-mmat
+* Bomberman clone:  
+https://github.com/ludrao/bitbox-bomberman
 
 EMULATORS
 =========
 
-* https://github.com/makapuf/bitboy	Gameboy
-* https://github.com/makapuf/bitbox-spectrum	Sinclair ZX Spectrum
+* Gameboy emulator:  
+https://github.com/makapuf/bitboy
+* Sinclair ZX Spectrum:  
+https://github.com/makapuf/bitbox-spectrum
 
 MUSIC
 =====
 
-* https://github.com/makapuf/beatblocks	Drum loop sequencer
-* https://github.com/makapuf/bitbox-mod	Amiga MOD player
-* https://github.com/pulkomandy/bitbox-chiptracker	Tracker for chiptune engine
+* Drum loop sequencer:  
+https://github.com/makapuf/beatblocks	
+* Amiga MOD player:  
+https://github.com/makapuf/bitbox-mod
+* Tracker for chiptune engine (currently not _native_ to bitbox, but can compose for bitbox):  
+https://github.com/pulkomandy/bitbox-chiptracker
