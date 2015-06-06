@@ -3,7 +3,8 @@ This is the software index compiled by @pulkomandy
 SDK
 ===
 
-* https://github.com/makapuf/bitbox	Main SDK and samples (video player, crappy bird)
+* Main SDK and samples (video player, crappy bird):  
+https://github.com/makapuf/bitbox
 
 GAMES
 =====
