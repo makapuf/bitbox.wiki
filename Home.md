@@ -1,13 +1,11 @@
-Welcome to the bitbox wiki!
+# Welcome to the bitbox wiki!
 
 
-See bitbox [[Software Index]]
+ * See the [[Software Index]] : all software indexed here !
+ * See the [[Tutorials]]
 
 Here are some tutorials to start with Bitbox programming : 
 
  * [[TutorialBasics]]
  * [[TutorialKernel]]
 
-Some Games, completed or in progress : 
-
- * Jump ! By Makapuf [[http://bitboxconsole.blogspot.fr/search/label/jump]]
