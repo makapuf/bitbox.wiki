@@ -9,4 +9,4 @@ Here are some random gamedev useful misc. links, to be sorted .. add your own !
  - NES development opensource Games : http://shiru.untergrund.net/code.shtml
  - Tile based games tutorial : http://www.tonypa.pri.ee/tbw/
  - Tile games graphic design (french) : http://www.lesforges.org/article/cours-pixel-art-tiles
- - Raycasting ... lodev.org/cgtutor/raycasting.html
+ - Raycasting ... http://lodev.org/cgtutor/raycasting.html
