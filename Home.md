@@ -13,6 +13,6 @@ Here are some tutorials to start with Bitbox programming:
 
 ## Helpful code tidbits
 
- * [[Input-for-games]]:  How to get button presses and ignore held buttons
+ * [[Input for games]]:  How to get button presses and ignore held buttons
 
 many more on the blog, need to get them here
