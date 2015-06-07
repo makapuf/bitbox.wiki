@@ -6,7 +6,7 @@ SDK
 * Main SDK and samples (video player, crappy bird):  
 https://github.com/makapuf/bitbox
 
-GAMES
+Games
 =====
 
 * Jump, try to jump as high as you can, even into space:  
@@ -26,7 +26,7 @@ https://github.com/lowagner/bitbox-mmat
 * Bomberman clone:  
 https://github.com/ludrao/bitbox-bomberman
 
-EMULATORS
+Emulators
 =========
 
 * Gameboy emulator:  
@@ -34,7 +34,7 @@ https://github.com/makapuf/bitboy
 * Sinclair ZX Spectrum:  
 https://github.com/makapuf/bitbox-spectrum
 
-MUSIC
+Music
 =====
 
 * Drum loop sequencer:  
