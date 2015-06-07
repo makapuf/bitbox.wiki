@@ -43,3 +43,10 @@ https://github.com/makapuf/beatblocks
 https://github.com/makapuf/bitbox-mod
 * Tracker for chiptune engine (currently not _native_ to bitbox, but can compose for bitbox):  
 https://github.com/pulkomandy/bitbox-chiptracker
+
+Misc.
+=====
+
+* Slideshow presenter, gives presentations on the bitbox from a PDF slideshow : 
+(including a presentation given at FOSDEM 2015)
+https://github.com/makapuf/bitbox-prez
