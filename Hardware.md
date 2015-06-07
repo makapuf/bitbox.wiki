@@ -9,8 +9,13 @@ https://github.com/makapuf/bitbox/tree/master/hardware
 
 ## Storage
 
-* microSD card
+* microSD card port
 * flash storage (?)
+
+## Inputs
+
+* 2 USB ports
+* UEXT
 
 ## Outputs
 
