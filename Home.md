@@ -1,5 +1,7 @@
 # Welcome to the bitbox wiki!
 
+Take a look at the [[Hardware]] page if you want to know more about the device itself.
+
 ## Software & Games 
 
  * See the [[Software Index]]: all software indexed here!
