@@ -1,16 +1,34 @@
 So you got a bitbox, and now how do you use it?  It is very easy.
 
-1.  Get a microSD card, and format it as FAT.
+## Running included game.
 
-2.  From the bitbox SDK (https://github.com/makapuf/bitbox), add 1st_boot and 2nd_boot binary files (.bin) to the root of your SD card.  ((.elf or .bin files??)
+Generally the bitbox ships with an included game. Which one depends of my mood (or your wish).
 
-3.  Add other game binary files (such as those found in [[Software Index]]) to the root of your SD card.  ((Do we use the .elf files or the .bin files??))
+1. plug in a USB keyboard or some controllers, and connect the bitbox via VGA into a monitor/TV.
+
+2. Add power via microUSB or power pins. Play game.
+
+## Flashing New games (see [[Software-Index]])
+
+1.  Get a microSD card, and format it as FAT32.
+
+2.  From the bitbox SDK (https://github.com/makapuf/bitbox), add 2nd_boot.bin to the root of your SD card. 1st bootloader is already in flash. It can be updated but you won't have to.
+
+3.  Add other games (such as those found in [[Software Index]]) binary files (.bin) to the root of your SD card, as well as corresponding icons (.pbm files with the same filenames). Such files are available under the [binary releases on github] (https://github.com/makapuf/bitbox/releases) for different games.
 
 4.  Plug in the SD card, plug in a USB keyboard or some controllers, and connect the bitbox via VGA into a monitor/TV.
 
-5.  Add power via microUSB.  Play games.
+5.  Add power via microUSB or power pins.
 
-To accomplish 2 and 3, you'll probably need to get a [[Development Setup]] going.  ((Unless can we start hosting .elf and .bin files on Github??))  After that, it's a simple `make` in each directory.
+6.  Press user button, keep pressed and press reset button. The console will now load and boot the second bootloader. Select the game you want, press the button, wait while flashing and when the game is said to be OK, press reset.
+
+7. Play game.
+
+8. GOTO 6.
+
+## Going further
+
+To further your experience and start _developing_ games, you'll probably need to get a [[Development Setup]] going.  After that, it's a simple `make` in each directory.
 
 Good luck, and make sure to ask any questions on the mailing list:  
 https://groups.google.com/forum/#!forum/bitbox-console
