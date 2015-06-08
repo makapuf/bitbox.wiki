@@ -2,7 +2,7 @@ So you got a bitbox, and now how do you use it?  It is very easy.
 
 ## Running included game.
 
-Generally the bitbox ships with an included game in flash memory. Which one depends on my mood (or your wish), but can easily be changed (see next section).
+Generally the bitbox ships with an included game in flash memory. Which one depends on my mood (or your wish), but it can easily be changed (see next section).
 
 1. plug in a USB keyboard or some controllers, and connect the bitbox via VGA into a monitor/TV.
 
