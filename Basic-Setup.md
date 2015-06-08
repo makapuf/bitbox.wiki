@@ -12,7 +12,7 @@ Generally the bitbox ships with an included game. Which one depends of my mood (
 
 1.  Get a microSD card, and format it as FAT32.
 
-2.  From the bitbox SDK (https://github.com/makapuf/bitbox), add 2nd_boot.bin to the root of your SD card. 1st bootloader is already in flash. It can be updated but you won't have to.
+2.  From the [bitbox SDK] (https://github.com/makapuf/bitbox) or a [bitbox binary release] (https://github.com/makapuf/bitbox/releases), add 2nd_boot.bin to the root of your SD card. 1st bootloader is already in flash. It can be updated but you won't have to.
 
 3.  Add other games (such as those found in [[Software Index]]) binary files (.bin) to the root of your SD card, as well as corresponding icons (.pbm files with the same filenames). Such files are available under the [binary releases on github] (https://github.com/makapuf/bitbox/releases) for different games.
 
@@ -20,7 +20,7 @@ Generally the bitbox ships with an included game. Which one depends of my mood (
 
 5.  Add power via microUSB or power pins.
 
-6.  Press user button, keep pressed and press reset button. The console will now load and boot the second bootloader. Select the game you want, press the button, wait while flashing and when the game is said to be OK, press reset.
+6.  Press user button, keep pressed and press reset button. The console will now load and boot the second bootloader. Select the game you want, press the button, wait while flashing and when the game is said to be OK, press reset.  Now the game is in flash memory, and will play anytime you start the bitbox.
 
 7. Play game.
 
