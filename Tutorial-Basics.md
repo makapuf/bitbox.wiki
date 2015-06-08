@@ -1,4 +1,4 @@
-We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.
+We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.  Note that in recent versions of Ubuntu, you may not need to specifically add any extra repositories; everything you need is in the standard repositories.
 
 # Compiler setup
 
