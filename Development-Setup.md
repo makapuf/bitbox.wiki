@@ -1,4 +1,4 @@
-We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.  Note that in recent versions of Ubuntu, you may not need to specifically add any extra repositories; everything you need is in the standard repositories.
+We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.
 
 # Compiler setup
 
@@ -13,7 +13,6 @@ For ubuntu, there's even a PPA which tracks the project for us. Spoiled, I tell 
 First, install some development tools ; open a terminal and input
 ```bash
     sudo apt-get install build-essentials
-    sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
     sudo apt-get update
     sudo apt-get install gcc-arm-none-eabi
 ```
