@@ -2,7 +2,7 @@ So you got a bitbox, and now how do you use it?  It is very easy.
 
 ## Running included game.
 
-Generally the bitbox ships with an included game. Which one depends of my mood (or your wish).
+Generally the bitbox ships with an included game in flash memory. Which one depends on my mood (or your wish), but can be easily changed (see next section).
 
 1. plug in a USB keyboard or some controllers, and connect the bitbox via VGA into a monitor/TV.
 
@@ -20,7 +20,7 @@ Generally the bitbox ships with an included game. Which one depends of my mood (
 
 5.  Add power via microUSB or power pins.
 
-6.  Press user button, keep pressed and press reset button. The console will now load and boot the second bootloader. Select the game you want, press the button, wait while flashing and when the game is said to be OK, press reset.  Now the game is in flash memory, and will play anytime you start the bitbox.
+6.  Press user button, keep pressed and press reset button. The console will now load and boot the second bootloader. Select the game you want, press the button, wait while flashing and when the game is said to be OK, press reset.  Now the game is in flash memory, and will play anytime you start the bitbox, even without the SD card in.
 
 7. Play game.
 
