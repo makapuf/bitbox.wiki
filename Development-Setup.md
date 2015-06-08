@@ -1,6 +1,6 @@
 We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.
 
-Please note that you can compile under [[Haiku OS]] or even [[Windows]]
+Please note that you can compile under [[Haiku OS|DevelopmentHaiku]] or even [[Windows|DevelopmentWindows]]
 
 # Compiler setup
 
