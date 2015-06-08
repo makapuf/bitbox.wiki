@@ -1,5 +1,7 @@
 We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.
 
+Please note that you can compile under [[Haiku OS]] or even [[Windows]]
+
 # Compiler setup
 
 We're going to get a build environment to compile to ARM Cortex M4 bare metal, including the compiler, the libraries and a command line debugger.
