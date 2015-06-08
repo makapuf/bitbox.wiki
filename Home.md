@@ -9,6 +9,7 @@ Take a look at the [[Hardware]] page if you want to know more about the device i
 ## Tutorials 
 Here are some tutorials to start with Bitbox programming: 
 
+ * [[Basic Setup]]:  How to get started playing games on your bitbox.
  * [[Development Setup]]:  How to get a development setup going, both hardware and software wise.
  * [[Kernel Tutorial]]:  How to write a simple kernel/game.
  * [[Graphical Modes]]:  How to use TextMode and GraphicsMode in your kernel/game.
