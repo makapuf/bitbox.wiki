@@ -1,6 +1,3 @@
-Game input
-==========
-
 Standard macros and input
 -------------------------
 
