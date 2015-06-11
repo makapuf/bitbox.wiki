@@ -37,7 +37,7 @@ Which means that the same game can be played on the host platform or on the boar
 
 # Uploading
 
-To upload to the board, the simplest (but least flexible) route is to put files on the microSD card.  You cannot flash the main memory from here, in case you want to modify the 1st_boot bootloader, but you can modify the 2nd_boot bootloader as well as upload games to play.  ((Is this correct??))
+To upload to the board, the simplest (but least flexible) route is to put files on the microSD card.  You will flash the main memory from here. The first bootloader (which role is only to load the second one on the card) will not me modified, but you will be flashing the main Flash. So you cannot modify the 1st_boot bootloader, but you can modify the 2nd_boot bootloader as well as upload games to play. 
 
 The remainder of this article deals with more hardware intensive options.  You can use a stlink debug interface (main option now) or directly to the board using USB dfu protocol.  
 
@@ -45,7 +45,7 @@ The remainder of this article deals with more hardware intensive options.  You c
 
 You will need a stlinkv2-compatible discovery board for that. Those can be inexpensive boards from ST, useful for experimenting with STM MCUs. (not necessarily an stm32f4 one)
 
-![image of the board in debugging mode](IMG_5103b.jpg)
+![image of the board in debugging mode](http://2.bp.blogspot.com/-Yra24VNB8sw/U_4WxnxSbKI/AAAAAAAAAJ8/pEfoL639fY0/s1600/plug_swd.jpg)
 
 Connect the 4-pin SWD interface to the SWD interface of bitbox and the power from the Discovery to your board. Beware that the connexions on the bitbox are (as rev 0.1) gnd-IO-Clk-Vcc, while the connectors on the Discovery are Vdd, CLK, Gnd, IO.
 
