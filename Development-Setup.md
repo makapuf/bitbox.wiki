@@ -69,9 +69,56 @@ Note : this part has to be refined and developed !!
  - boot on the bootloader
  - use dfu-util on the binary
 
-## Uploading using micro USB
+## Uploading using micro USB and the chip internal Bootloader
 
-Here be dragons.
+Bitbox can be flashed using just an USB connection to your PC with no additional hardware.
+
+
+Here are the instructions :
+
+- solder the solder jumpers SJ1 and SJ2 on the back of the board. They are there because you shouldn't have it plugged at the same time as USB2 ; so beware !
+- Plug the micro USB  to a PC to bitbox using a micro USB cable
+- Connect the jumper on the top of the board, close to the VGA connector.  This will pull the BOOT0 Up (it is normally pulled down). BOOT1 is always pulled down.
+- Reset your board.
+
+The STM32f4  states that:
+
+>     The hardware required to put the STM32F4xx into System memory boot mode consists of any circuitry, switch or jumper, capable of holding the BOOT0 pin high and the BOOT1 pin low during reset.
+
+Well, that's just what we did. So the box can accept connections from USB
+
+(next steps are valid on linux ubuntu)
+- if it's not present, install the dfu-util software using
+
+```sudo apt-get install dfu-util```
+
+-check your board connection with
+```
+> dfu-util -l
+```
+
+or lsusb, where a line like
+```
+Bus 003 Device 083: ID 0483:df11 STMicroelectronics STM Device in DFU Mode
+```
+
+will appear
+
+- then you can load a dfu file or a bin file ! Example (thanks to marcus) :
+
+```
+> sudo dfu-util -d 0483:df11 -c 1 -i 0 -a 0 -s 0x08000000 -D testkernel.bin
+```
+
+(you can use the micropython udev rules linked hereafter to omit the sudo thing ..)
+
+useful pointers :
+
+- https://github.com/micropython/micropython/wiki/Board-STM32F407-Discovery
+- http://dfu-util.gnumonks.org/
+- http://www.st.com/web/en/resource/technical/document/application_note/CD00167594.pdf
+
+
 
 # Debugging with hardware
 
