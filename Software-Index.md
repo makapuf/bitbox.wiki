@@ -25,6 +25,8 @@ https://github.com/pulkomandy/beamracer_btbx
 https://github.com/lowagner/bitbox-mmat
 * Bomberman clone:  
 https://github.com/ludrao/bitbox-bomberman
+* Rapid Ball : control a ball falling on platforms .. beware of falling into ground or ceiling !
+https://github.com/makapuf/bitbox-rapidball
 
 Emulators
 =========
