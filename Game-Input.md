@@ -1,7 +1,13 @@
+# Gamepad
+
 Standard macros and input
 -------------------------
+All inputs methods are defined in bitbox.h 
 
-You need to call this function in order to get a keyboard to emulate a gamepad:
+Gamepad buttons are stored in a global uint16_t gamepad_buttons[2]. 
+They are rewritten each frame with the current values.
+
+You need to call this function in order to get a keyboard to emulate a gamepad (ie transform keyboard events to gamepad button status):
 
     void game_frame(void)
     {
@@ -9,18 +15,20 @@ You need to call this function in order to get a keyboard to emulate a gamepad:
        // the rest of your code for each game frame
     }
 
-And with the following macro, you can check whether the state of a certain key is depressed or not:
+(If you don't use it, you will see individual keyboard events as well as the real gamepad state)
 
-    #define GAMEPAD_PRESSED(id, key) my_gamepad_buttons[id] & gamepad_##key
+And with the following macro (already defined in bitbox.h), you can check whether the state of a certain key is depressed or not:
 
-where `id` is the player number (either 0 or 1 for now), and `key` is one of the following:  start, A, B, X, Y, select, L, R, etc.  You can use it like this:
+    #define GAMEPAD_PRESSED(id, key) gamepad_buttons[id] & gamepad_##key
+
+where `id` is the gamepad number (either 0 or 1 for now), and `key` is one of the following:  start, A, B, X, Y, select, L, R, etc.  You can use it like this:
 
     if (GAMEPAD_PRESSED(0, start))
     {
         message("player 0's start button is depressed.\n");
     }
 
-check out https://github.com/makapuf/bitbox-polar for a good example of how things all tie together.
+check out https://github.com/makapuf/bitbox-polar or https://github.com/makapuf/bitbox/tree/master/test_usb for a good example of how things all tie together (for the latter, mixing mouse, gamepad and keyboard).
 
 
 Ignoring held buttons
@@ -59,3 +67,44 @@ though notice:  you shouldn't UNPRESS a button (`UNPRESS(0, start)`) unless that
     }
 
 check out https://github.com/lowagner/bitbox-mmat for a good example of how things all tie together.
+
+Another possibility (used in bdash) :
+
+    uint16_t previous_gamepad[2];
+    #define PUSHED(id,key) (gamepad_buttons[id] & ~previous_gamepad[id] & gamepad_##key) 
+
+    void game_frame (void) {
+        
+        ... your game logic ...
+        if (PUSHED(0,start)) ...        
+        if (PUSHED(0,up)) ...
+        ... your game logic ...
+ 
+
+        for (int i=0;i<2;i++)
+            previous_gamepad[i] = gamepad_buttons[i];
+    }
+
+# Mouse
+
+A USB mouse can be used quite simply. Just check https://github.com/makapuf/bitbox/tree/master/test_usb 
+
+Mice are handled through the event system, with basically three events : 
+
+    e.type = evt_mouse_move: use e.mov.x and e.mov.y (relative movement, signed)
+    e.type = evt_mouse_click: use e.button.id (0=left, 1=right, 2=middle)
+    e.type = evt_mouse_release: use e.button.id also
+
+If you don't want to use events, you can also use data_mouse_x, data_mouse_y and data_mouse_buttons variables (see bitbox.h).
+
+# Keyboard
+
+Also see https://github.com/makapuf/bitbox/tree/master/test_usb 
+
+Again, you can use events, with 
+    e.type = evt_keyboard_press: use e.kbd.key (key ) with e.kbd.mod (modifier bitmap, see bitbox.h)
+    e.type = evt_keyboard_release 
+
+be careful that you will get key IDs, not ascii letters. By example, the A key will have a different id on azerty since it's not the same key. 
+
+You can use translation funciton kbd_map to convert keyboard type to ascii chars (see [bitbox.h](https://github.com/makapuf/bitbox/blob/master/lib/bitbox.h))
