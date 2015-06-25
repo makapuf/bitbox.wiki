@@ -23,7 +23,7 @@ mode | type      | colors | resolution | VRAM    | kernel mode   |
  5   | graphical | 256    | 320x200    | 64k     | 640x480       |
 10   | text      | 256*   | 80x30      | <10k    | 640x480       | 
 11   | text      | 256*   | 120x75     | <10k    | 800x600       |
-
+12   | text      | 256*   | 80x60      | <10k    | 640x480       |
 
 
 *text modes 0 and 1 are only B&W (well, whatever you define as palette 0 and 1). Modes 10 and 11 use a 256 entry palette of u16 fg / u16 bg attributes. Beware that using mode 11 (really stretching the harwdare) with too much color changes per line might create dark lines.
