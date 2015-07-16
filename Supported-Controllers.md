@@ -1,10 +1,15 @@
-What is the compatibility of various controllers or devices?
+Compatibility is pretty good!
 
 ## USB devices
 
 * All standard USB keyboards should be fine.
-* Specific game controllers???  Unknown:  Xbox, etc.
-
+* Specific game controllers are baked in:
+  ** Thrustmaster Firestorm - but with no select/start button (???)
+  ** Trust GXT 24 
+  ** SNES Gamepad USB
+  ** PS3 dualshock 3
+  ** Logitech Precision Gamepad
+* If your device is not supported, you can add support!  See [here](http://bitboxconsole.blogspot.fr/2014/06/rev2-bitboxes-available-how-to-get-your.html).
 
 ## UEXT port
 
