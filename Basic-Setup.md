@@ -4,11 +4,11 @@ So you got a bitbox, and now how do you use it?  It is very easy.
 
 Generally the bitbox ships with an included game in flash memory. Which one depends on my mood (or your wish), but it can easily be changed (see next section).
 
-1. plug in a USB keyboard or some controllers, and connect the bitbox via VGA into a monitor/TV.
+1. plug in a USB keyboard or some [[supported controllers]], and connect the bitbox via VGA into a monitor/TV.
 
 2. Add power via microUSB or power pins. Play game.
 
-## Flashing New games (see [[Software-Index]])
+## Flashing New games (see [[Software Index]])
 
 1.  Get a microSD card, and format it as FAT32.
 
