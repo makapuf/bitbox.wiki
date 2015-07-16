@@ -3,7 +3,7 @@ Compatibility is pretty good!
 ## USB devices
 
 * All standard USB keyboards should be fine.
-* Specific game controllers are baked in:
+* Certain game controllers are baked in:
   * Thrustmaster Firestorm - but with no select/start button (???)
   * Trust GXT 24 
   * SNES Gamepad USB
