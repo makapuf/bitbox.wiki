@@ -9,7 +9,7 @@ Compatibility is pretty good!
   * SNES Gamepad USB
   * PS3 dualshock 3
   * Logitech Precision Gamepad
-* If your device is not supported, you can add support!  See [here](http://bitboxconsole.blogspot.fr/2014/06/rev2-bitboxes-available-how-to-get-your.html).
+* If your device is not supported, you can help us add support!  See [here](http://bitboxconsole.blogspot.fr/2014/06/rev2-bitboxes-available-how-to-get-your.html).
 
 ## UEXT port
 
