@@ -28,12 +28,13 @@ execution engines
 
 must be able to recover source (no bytecode interpreter), but maybe we can store the AST only (or sth like that)
 
-  platform   |  size                       | nice to use                |  implementation ease  |  gamedev ease   
- ----------- | --------------------------- | -------------------------- | --------------------- | -------------
-  LUA        |  -- (how small can it be ?) |  ++, known by many         |  + (already exists)   |  ++          
-  python     |  ?? tinypy does pyc         |                            |    ??                 |  ??          
-  forth      |  ++                         | -- weird syntax for some   |  see mako console !   |  -    
-basic  | ++ | + | + (https://github.com/adamdunkels/ubasic) | +     
+  platform   |  size                       | nice to use                |  implementation ease  |  gamedev ease   | implementations
+ ----------- | --------------------------- | -------------------------- | --------------------- | ------------- | -----------
+  LUA        |  -- (how small can it be ?) |  ++, known by many         |  + (already exists)   |  ++     | elua     
+  python     |  ?? tinypy does pyc         |                            |    ??                 |  ??    | micropython tinypy      
+  forth      |  ++                         | -- weird syntax for some   |  see mako console !   |  -    | http://git.annexia.org/?p=jonesforth.git;a=blob_plain;f=jonesforth.S;hb=HEAD 
+basic  | ++ | + | + | +   | https://github.com/adamdunkels/ubasic ,  https://github.com/BleuLlama/TinyBasicPlus
   custom     |  ++                         | ? can                      |  --                   |  +           
+
 
 
