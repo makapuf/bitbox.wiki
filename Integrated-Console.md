@@ -32,7 +32,8 @@ must be able to recover source (no bytecode interpreter), but maybe we can store
  ----------- | --------------------------- | -------------------------- | --------------------- | -------------
   LUA        |  -- (how small can it be ?) |  ++, known by many         |  + (already exists)   |  ++          
   python     |  ?? tinypy does pyc         |                            |    ??                 |  ??          
-  forth      |  ++                         | -- weird syntax for some   |  see mako console !   |  -         
+  forth      |  ++                         | -- weird syntax for some   |  see mako console !   |  -    
+basic  | ++ | + | + (https://github.com/adamdunkels/ubasic) | +     
   custom     |  ++                         | ? can                      |  --                   |  +           
 
 
