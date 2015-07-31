@@ -20,4 +20,19 @@ Either we can do a pico8 execution engine or do something like it for the bitbox
 
 maybe we can aim at using a sprite/tile engine, using 256x200 resolution (black borders)
 
+source of games should be available / editable i think with a possibility to edit everything
+load/save from one unique file (to SD or flash memory), possibly compressed
+
+execution engines
+--------------------
+
+must be able to recover source (no bytecode interpreter), but maybe we can store the AST only (or sth like that)
+
+  platform   |  size                       | nice to use                |  implementation ease  |  gamedev ease   
+ ----------- | --------------------------- | -------------------------- | --------------------- | -------------
+  LUA        |  -- (how small can it be ?) |  ++, known by many         |  + (already exists)   |  ++          
+  python     |  ?? tinypy does pyc         |                            |    ??                 |  ??          
+  forth      |  ++                         | -- weird syntax for some   |  see mako console !   |  -         
+  custom     |  ++                         | ? can                      |  --                   |  +           
+
 
