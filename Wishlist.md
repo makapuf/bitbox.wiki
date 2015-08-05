@@ -1,4 +1,4 @@
-### games developed specifically for bitbox:
+### games developed for bitbox:
 * platformer
 * RPG/adventure
 * 3d air combat:  suggested name, StarBox 8 (or 16)
@@ -7,7 +7,7 @@
 ### meta-games / emulators:
 * gameboy emulator:  want to run roms from SD card, not from flash
 * NES emulator:  after getting it to work in the first place, also run roms from SD card
-* pico-8-like game-builder/designer (see [Integrated Console]), share pictures to share the games:  save and run these games from SD card
+* pico-8-like game-builder/designer (see [[Integrated Console]]), share pictures to share the games:  save and run these games from SD card
 * ?
 
 
