@@ -8,7 +8,7 @@
 - [ ] code to use a USB MIDI controller (like a USB piano)
 - [ ] ?
 
-### meta-game (in-house game designer):
+### meta-games:
 - [ ] [pico-8](http://www.lexaloffle.com/pico-8.php)-like game-builder/designer (see [[Integrated Console]]), share pictures to share the games:  save and run these games from SD card
 - [ ] ?
 
