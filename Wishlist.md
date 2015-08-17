@@ -8,14 +8,13 @@
 * code to use a USB MIDI controller (like a USB piano)
 * ?
 
-### meta-games / emulators:
-* gameboy emulator:  want to run roms from SD card, not from flash
-* NES emulator:  after getting it to work in the first place, also run roms from SD card
+### meta-game (in-house game designer):
 * [pico-8](http://www.lexaloffle.com/pico-8.php)-like game-builder/designer (see [[Integrated Console]]), share pictures to share the games:  save and run these games from SD card
 * ?
 
-### ports:
-* ?
+### ports / emulators:
+* gameboy emulator:  want to run roms from SD card, not from flash
+* NES emulator:  after getting it to work in the first place, also run roms from SD card
 * ?
 
 ### porting an operating system
