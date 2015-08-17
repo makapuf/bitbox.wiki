@@ -1,34 +1,33 @@
-### games developed for bitbox:
-* platformer
-* RPG/adventure
-* 3d air combat:  suggested code name, StarBox 8
-* ?
+### games homebrewed for bitbox:
+[ ] platformer
+[ ] RPG/adventure
+[ ] 3d air combat:  suggested code name, StarBox 8
+[ ] ?
 
 ### utilities / libraries
-* code to use a USB MIDI controller (like a USB piano)
-* ?
+[ ] code to use a USB MIDI controller (like a USB piano)
+[ ] ?
 
 ### meta-game (in-house game designer):
-* [pico-8](http://www.lexaloffle.com/pico-8.php)-like game-builder/designer (see [[Integrated Console]]), share pictures to share the games:  save and run these games from SD card
-* ?
+[ ] [pico-8](http://www.lexaloffle.com/pico-8.php)-like game-builder/designer (see [[Integrated Console]]), share pictures to share the games:  save and run these games from SD card
+[ ] ?
 
 ### ports / emulators:
-* gameboy emulator:  want to run roms from SD card, not from flash
-* NES emulator:  after getting it to work in the first place, also run roms from SD card
-* ?
+[ ] gameboy emulator:  want to run roms from SD card, not from flash
+[ ] NES emulator:  after getting it to work in the first place, also run roms from SD card
+[ ] ?
 
 ### porting an operating system
 is it possible to do these (or if not, some explanation...)
-* [contiki OS](http://hitmen.c02.at/html/tools_contiki.html)
-* [Free RTOS](http://www.freertos.org/FreeRTOS-for-STM32F4xx-Cortex-M4F-IAR.html)
-* [microkernel RTOS](https://github.com/echronos/echronos)
-* ?
-
+[ ] [contiki OS](http://hitmen.c02.at/html/tools_contiki.html)
+[ ] [Free RTOS](http://www.freertos.org/FreeRTOS-for-STM32F4xx-Cortex-M4F-IAR.html)
+[ ] [microkernel RTOS](https://github.com/echronos/echronos)
+[ ] ?
 
 ### cleanup / bug fixing:
-* crappy bird needs to work
-* alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension
-* ?
+[ ] crappy bird needs to work
+[ ] alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension
+[ ] ?
 
 ### kickstarter/indiegogo/crowdsupply
 
