@@ -32,4 +32,10 @@ is it possible to do these (or if not, some explanation...)
 
 ### kickstarter/indiegogo/crowdsupply
 
-once we get a good set of games (see above), it might be nice.
+once we get a good set of games (see above), it might be nice.  
+
+some "stretch" goals or possible rewards:
+* cool case options...?
+  * NES style plastic case
+  * aluminum case
+* battery powered option (maybe with a charger circuit thrown in)
