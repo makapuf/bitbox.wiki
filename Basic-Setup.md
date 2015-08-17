@@ -1,6 +1,6 @@
 So you got a bitbox, and now how do you use it?  It is very easy.
 
-## Running included game.
+## Running included game
 
 Generally the bitbox ships with an included game in flash memory. Which one depends on my mood (or your wish), but it can easily be changed (see next section).
 
@@ -8,7 +8,9 @@ Generally the bitbox ships with an included game in flash memory. Which one depe
 
 2. Add power via microUSB or power pins. Play game.
 
-## Flashing New games (see [[Software Index]])
+## Flashing new games
+
+For a list of available games, see the [[Software Index]], and proceed as follows:
 
 1.  Get a microSD card, and format it as FAT32.
 
