@@ -12,6 +12,7 @@ Just as a reminder, pico8 is
 - sound is 4Channels blips
 - map is 128x32 cels (layers ?)
 - 128 sprites 8x8 
+see the pico-8 website [here](http://www.lexaloffle.com/pico-8.php).
 
 bitbox-related
 --------------
