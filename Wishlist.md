@@ -1,7 +1,11 @@
 ### games developed for bitbox:
 * platformer
 * RPG/adventure
-* 3d air combat:  suggested name, StarBox 8 (or 16)
+* 3d air combat:  suggested code name, StarBox 8
+* ?
+
+### utilities / libraries
+* code to use a USB MIDI controller (like a USB piano)
 * ?
 
 ### meta-games / emulators:
@@ -10,16 +14,23 @@
 * pico-8-like game-builder/designer (see [[Integrated Console]]), share pictures to share the games:  save and run these games from SD card
 * ?
 
-
 ### ports:
 * ?
 * ?
+
+### porting an operating system
+is it possible to do these (or if not, some explanation...)
+* [contiki OS](http://hitmen.c02.at/html/tools_contiki.html)
+* [Free RTOS](http://www.freertos.org/FreeRTOS-for-STM32F4xx-Cortex-M4F-IAR.html)
+* [microkernel RTOS](https://github.com/echronos/echronos)
+* ?
+
 
 ### cleanup / bug fixing:
 * crappy bird needs to work
 * alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension
 * ?
 
-### kickstarter/indiegogo/crowdfunding
+### kickstarter/indiegogo/crowdsupply
 
 once we get a good set of games (see above), it might be nice.
