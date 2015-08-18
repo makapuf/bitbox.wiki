@@ -6,6 +6,7 @@
 
 ### utilities / libraries
 - [ ] code to use a USB MIDI controller (like a USB piano)
+- [ ] raycasting library (wolfenstein style?)
 - [ ] ?
 
 ### meta-games:
