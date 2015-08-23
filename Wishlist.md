@@ -26,8 +26,8 @@ is it possible to do these (or if not, some explanation...)
 - [ ] ?
 
 ### cleanup / bug fixing:
-- [ ] crappy bird needs to work
-- [ ] alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension
+- [ ] crappy bird needs to work -> what is not working ? (It works for me) please add a bug report if needed.
+- [ ] alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension -> added in bugtracker. 
 - [ ] ?
 
 ### kickstarter/indiegogo/crowdsupply
