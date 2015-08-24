@@ -29,6 +29,8 @@ https://github.com/ludrao/bitbox-bomberman
 https://github.com/makapuf/bitbox-rapidball
 * BBGunner, a duel between two players to the death:
 https://github.com/lowagner/bitbox-bbgunner
+* BitCaster, a raycasting game (WIP, just walking in a maze now): 
+https://github.com/makapuf/bitbox-bitcaster
 
 Emulators
 =========
