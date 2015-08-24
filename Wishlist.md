@@ -2,11 +2,12 @@
 - [ ] platformer
 - [ ] RPG/adventure
 - [ ] 3d air combat:  suggested code name, StarBox 8
+- [ ] doom-style FPS with raycasting
 - [ ] ?
 
 ### utilities / libraries
 - [ ] code to use a USB MIDI controller (like a USB piano)
-- [ ] raycasting library (wolfenstein style?)
+- [x] raycasting library
 - [ ] ?
 
 ### meta-games:
