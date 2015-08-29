@@ -6,8 +6,10 @@
 - [ ] ?
 
 ### utilities / libraries
-- [ ] code to use a USB MIDI controller (like a USB piano)
 - [x] [raycasting library](https://github.com/makapuf/bitbox-bitcaster)
+- [ ] examples with newlib (need to define _sbrk etc.)
+- [ ] a "test" C++ example directory (using new, delete, etc.)
+- [ ] code to use a USB MIDI controller (like a USB piano)
 - [ ] ?
 
 ### meta-games:
