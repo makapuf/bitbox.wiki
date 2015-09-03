@@ -37,7 +37,7 @@ Which means that the same game can be played on the host platform or on the boar
 
 # Uploading
 
-To upload to the board, the simplest (but least flexible) route is to put files on the microSD card.  You will flash the main memory from here. The first bootloader (which role is only to load the second one on the card) will not me modified, but you will be flashing the main Flash. So you cannot modify the 1st_boot bootloader, but you can modify the 2nd_boot bootloader as well as upload games to play. 
+To upload to the board, the simplest (but least flexible) route is to put files on the microSD card.  You will flash the main memory from here. The first bootloader (whose role is only to load the second one on the card) will not be modified, but you will be flashing the main Flash. So you cannot modify the 1st_boot bootloader, but you can modify the 2nd_boot bootloader as well as upload games to play. 
 
 The remainder of this article deals with more hardware intensive options.  You can use a stlink debug interface (main option now) or directly to the board using USB dfu protocol.  
 
