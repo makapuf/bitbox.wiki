@@ -41,3 +41,8 @@ some "stretch" goals or possible rewards:
   * NES style plastic case
   * aluminum case
 * battery powered option (maybe with a charger circuit thrown in)
+* some interesting UEXT modules:
+  * piezo speaker
+  * ethernet
+  * ambilight-style LED bar
+  * other ideas [here](https://groups.google.com/d/msg/bitbox-console/NY-y84V9vkY/qUuqmP61UhkJ)
