@@ -47,7 +47,7 @@ Music
 https://github.com/makapuf/beatblocks	
 * Amiga MOD player:  
 https://github.com/makapuf/bitbox-mod
-* Tracker for chiptune engine (currently not _native_ to bitbox, but can compose for bitbox):  
+* Tracker for chiptune engine (only missing load functionality on bitbox, but 100% on emulation):  
 https://github.com/pulkomandy/bitbox-chiptracker
 
 Misc.
