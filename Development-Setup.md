@@ -29,7 +29,7 @@ You will also notice in the root bitbox SDK directory:  the main files are under
 
 ## Bitbox emulation
 
-As mentioned earlier, the standard `make` for each project will build an emulated version binary (APPLICATION_emu) for your host platform.  You can test it out by running `./APPLICATION_emu`.
+As mentioned earlier, the standard `make` for each project will build an emulated version binary (with a name given by the NAME variable in the Makefile) for your host platform.  You can test it out by running `./NAME`, where you should substitute the NAME you gave your project.
 
 Internally, the emulator also exposes the same functions defined in kernel.h.
 Which means that the same game can be played on the host platform or on the board - up to a certain point...
