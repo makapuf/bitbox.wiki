@@ -33,10 +33,9 @@ must be able to recover source (no bytecode interpreter), but maybe we can store
   platform   |  size                       | nice to use                |  implementation ease  |  gamedev ease   | implementations
  ----------- | --------------------------- | -------------------------- | --------------------- | ------------- | -----------
   LUA        |  -- (min:256k/64k) |  ++, known by many         |  + (already exists)   |  ++     | elua     
-  python     |  ?? tinypy does pyc         |                            |    ??                 |  ??    | micropython tinypy      
-  forth      |  ++                         | -- weird syntax for some   |  see mako console !   |  -    | http://git.annexia.org/?p=jonesforth.git;a=blob_plain;f=jonesforth.S;hb=HEAD https://github.com/JohnEarnest/Mako
-basic  | ++ | + | + | +   | http://mmbasic.com/ , https://github.com/adamdunkels/ubasic ,  https://github.com/BleuLlama/TinyBasicPlus
+  python     |  ?? tinypy does pyc         |                            |    ??                 |  ??    | [micropython](https://github.com/micropython/micropython) tinypy      
+  forth      |  ++                         | -- weird syntax for some   |  see [Mako console](https://github.com/JohnEarnest/Mako)!   |  -    | [JonesForth](http://git.annexia.org/?p=jonesforth.git;a=blob_plain;f=jonesforth.S;hb=HEAD) 
+basic  | ++ | + | + | +   | [mmbasic](http://mmbasic.com/), [ubasic](https://github.com/adamdunkels/ubasic), [TinyBasicPlus](https://github.com/BleuLlama/TinyBasicPlus)
   custom     |  ++                         | ? can                      |  --                   |  +           
-
 
 
