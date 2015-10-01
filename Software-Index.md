@@ -31,7 +31,7 @@ https://github.com/makapuf/bitbox-rapidball
 https://github.com/lowagner/bitbox-bbgunner
 * BitCaster, a raycasting game (WIP, just walking in a maze now): 
 https://github.com/makapuf/bitbox-bitcaster
-* 3D Checkers : A game of checkers in 3D with AI , by lowagner
+* 3D Checkers : A game of checkers in 3D (no AI yet), by lowagner
 https://github.com/lowagner/bitbox-checkers3d
 
 Emulators
