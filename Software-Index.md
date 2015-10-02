@@ -33,6 +33,8 @@ https://github.com/lowagner/bitbox-bbgunner
 https://github.com/makapuf/bitbox-bitcaster
 * 3D Checkers : A game of checkers in 3D (no AI yet), by lowagner
 https://github.com/lowagner/bitbox-checkers3d
+* Snake : A Snake game for the bitbox (WIP) , by lowagner
+https://github.com/lowagner/bitbox-snake
 
 Emulators
 =========
