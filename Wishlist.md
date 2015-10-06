@@ -29,8 +29,8 @@ is it possible to do these (or if not, some explanation...)
 - [ ] ?
 
 ### cleanup / bug fixing:
-- [ ] alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension -> added in bugtracker - or we could start making all official binary names <= 8 chars (before the .bin extension).
 - [ ] fix tiny pixel-glitches in bitbox visual output
+- [ ] alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension -> added in bugtracker - or we could start making all official binary names <= 8 chars (before the .bin extension).
 - [ ] ?
 
 ### kickstarter/indiegogo/crowdsupply
