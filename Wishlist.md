@@ -28,14 +28,6 @@ is it possible to do these (or if not, some explanation...)
 - [ ] [microkernel RTOS](https://github.com/echronos/echronos)
 - [ ] ?
 
-### cleanup / bug fixing
-
-(I think bug fixing should rather be in the Tracker.)
-
-- [ ] fix tiny pixel-glitches in bitbox visual output
-- [ ] alphabetical order in bootloader 2, show more of the name of the game, perhaps hide "bin" extension -> added in bugtracker - or we could start making all official binary names <= 8 chars (before the .bin extension).
-- [ ] ?
-
 ### kickstarter/indiegogo/crowdsupply
 
 once we get a good set of games (see above), it might be nice.  
