@@ -9,8 +9,8 @@ https://github.com/makapuf/bitbox/tree/master/hardware
 
 ## Storage
 
-* microSD card port
-* flash storage (?)
+* microSD card port, FAT file format
+* 1 MB internal flash storage
 
 ## Inputs
 
