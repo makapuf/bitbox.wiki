@@ -19,6 +19,7 @@
 ### ports / emulators:
 - [ ] gameboy emulator:  want to run roms from SD card, not from flash
 - [ ] NES emulator:  after getting it to work in the first place, also run roms from SD card
+- [ ] Uzebox emulator:  run ROMS from SD card
 - [ ] ?
 
 ### porting an operating system
