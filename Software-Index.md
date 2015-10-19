@@ -11,7 +11,7 @@ Games
 Platformers/reflex-based games
 ------------------------------
 
-* BBGunner, a duel between two players to the death:
+### BBGunner, a duel between two players to the death:
 https://github.com/lowagner/bitbox-bbgunner
 <img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/bbgunner.png" alt="Picture of duel" width="50%" height="50%">
 * Boulder Dash clone, mine those gems (and mind the boulders):  
