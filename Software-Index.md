@@ -20,7 +20,8 @@ https://github.com/makapuf/bitbox-bdash
 <img src="https://raw.githubusercontent.com/makapuf/bitbox-bdash/master/web/bdash_demo.gif" alt="Boulder dashery" width="50%" height="50%">
 
 * Game & Watch style Fire:  
-https://github.com/makapuf/bitbox-fire
+https://github.com/makapuf/bitbox-fire 
+
 <img src="http://3.bp.blogspot.com/-y4zqlWs6mj0/UtXGJvGEJ5I/AAAAAAAAAC4/5wqTpH3myj8/s1600/firemen.png" alt="Help those people escape" width="50%" height="50%">
 
 * Jump, try to jump as high as you can, even into space:  
