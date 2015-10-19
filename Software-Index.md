@@ -16,6 +16,7 @@ https://github.com/lowagner/bitbox-bbgunner
 <img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/bbgunner.png" alt="Picture of duel" width="50%" height="50%">
 * Boulder Dash clone, mine those gems (and mind the boulders):  
 https://github.com/makapuf/bitbox-bdash
+<img src="https://raw.githubusercontent.com/makapuf/bitbox-bdash/master/web/bdash_demo.gif"> alt="Boulder dashery" width="50%" height="50%">
 * Game&Watch style Fire:  
 https://github.com/makapuf/bitbox-fire
 * Jump, try to jump as high as you can, even into space:  
