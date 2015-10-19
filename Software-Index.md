@@ -34,7 +34,7 @@ https://github.com/makapuf/bitbox-polar
 https://github.com/makapuf/bitbox-rapidball
 
 
-* ***Snake:*** A snake-clone for the bitbox (one or two player), by lowagner
+* **Snake:** A snake-clone for the bitbox (one or two player), by lowagner
 https://github.com/lowagner/bitbox-snake  
 <img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Help those people escape" width="50%" height="50%">
 
