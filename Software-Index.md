@@ -11,7 +11,7 @@ Games
 Platformers/reflex-based games
 ------------------------------
 
-**BBGunner:**  
+#### BBGunner:  
 A duel between two players to the death:  
 <img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/bbgunner.png" alt="Picture of duel" width="50%" height="50%">  
 https://github.com/lowagner/bitbox-bbgunner  
