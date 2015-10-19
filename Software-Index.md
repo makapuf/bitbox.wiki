@@ -25,12 +25,18 @@ https://github.com/makapuf/bitbox-fire
 
 * Jump, try to jump as high as you can, even into space:  
 https://github.com/makapuf/bitbox-jump
+
 * Polarity clone, opposites attract and like charges repel:  
 https://github.com/makapuf/bitbox-polar
+
+
 * Rapid Ball: control a ball falling on platforms... beware of falling into ground or ceiling!
 https://github.com/makapuf/bitbox-rapidball
-* Snake: A snake-clone for the bitbox (one or two player), by lowagner
-https://github.com/lowagner/bitbox-snake
+
+
+* ***Snake:*** A snake-clone for the bitbox (one or two player), by lowagner
+https://github.com/lowagner/bitbox-snake  
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Help those people escape" width="50%" height="50%">
 
 Puzzle/challenge games
 ----------------------
