@@ -11,23 +11,24 @@ Games
 Platformers/reflex-based games
 ------------------------------
 
-* BBGunner, a duel between two players to the death:
+* **BBGunner:** a duel between two players to the death:
 <img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/bbgunner.png" alt="Picture of duel" width="50%" height="50%">  
 https://github.com/lowagner/bitbox-bbgunner  
 
-* Boulder Dash clone, mine those gems (and mind the boulders):  
+* **Boulder Dash clone:** mine those gems (and mind the boulders):  
 <img src="https://raw.githubusercontent.com/makapuf/bitbox-bdash/master/web/bdash_demo.gif" alt="Boulder dashery" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-bdash  
 
-* Game & Watch style Fire:  
+* **Game & Watch style Fire:**  
 <img src="http://3.bp.blogspot.com/-y4zqlWs6mj0/UtXGJvGEJ5I/AAAAAAAAAC4/5wqTpH3myj8/s1600/firemen.png" alt="Help those people escape" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-fire  
 
-* Jump, try to jump as high as you can, even into space:  
+* **Jump:** try to jump as high as you can, even into space:  
 <img src="http://3.bp.blogspot.com/-OqU0i42qvWE/Uj2ZLVveFeI/AAAAAAAAABw/nhNTq73NnK0/s1600/screenshot_intro.png" alt="Space jumper" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-jump  
 
-* Polarity clone, opposites attract and like charges repel:  
+* **Polarity clone:** opposites attract and like charges repel:  
+<img src="https://github.com/makapuf/bitbox-polar/raw/master/doc/intro.png" alt="Polarizing!" width="50%" height="50%">
 https://github.com/makapuf/bitbox-polar
 
 
