@@ -49,30 +49,41 @@ https://github.com/lowagner/bitbox-snake
 Puzzle/challenge games
 ----------------------
 
-* 2048 clone:  
+**2048 clone:**  
 https://github.com/makapuf/bitbox-2048
-* 3D Checkers: A game of checkers in 3D (two player hotseat), by lowagner
+
+**3D Checkers:**  
+A game of checkers in 3D (two player hotseat):  
+<img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/check3d.png" height="50%" width="50%">  
 https://github.com/lowagner/bitbox-checkers3d
-* Memory matrix, memorize rows and columns of colors to put them back:
+
+**Memory matrix:**  
+memorize rows and columns of colors to put them back:  
+<img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/mmat.gif" height="50%" width="50%">  
 https://github.com/lowagner/bitbox-mmat
 
 Works in progress (WIP)
 -----------------------
 
-* Outrun style racing:    
+**Outrun style racing:**  
 https://github.com/pulkomandy/beamracer_btbx	
-* BitCaster, a raycasting game (just walking in a maze now): 
+
+**BitCaster:**  
+A raycasting game (just walking in a maze now):  
 https://github.com/makapuf/bitbox-bitcaster
-* Bomberman clone:  
+
+**Bomberman clone:**  
 https://github.com/ludrao/bitbox-bomberman
 
 
 Emulators
 =========
 
-* Gameboy emulator:  
+**Gameboy emulator:**  
+<img src="http://3.bp.blogspot.com/-173PORc21tU/Uub4nOvZhvI/AAAAAAAAADo/sAth5ITax_8/s1600/gb_drmario.png">  
 https://github.com/makapuf/bitboy
-* Sinclair ZX Spectrum:  
+
+**Sinclair ZX Spectrum:**  
 https://github.com/makapuf/bitbox-spectrum
 
 Music
