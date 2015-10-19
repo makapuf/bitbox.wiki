@@ -30,9 +30,9 @@ https://github.com/makapuf/bitbox-jump
 https://github.com/makapuf/bitbox-polar
 
 
-* Rapid Ball: control a ball falling on platforms... beware of falling into ground or ceiling!
+* **Rapid Ball:** control a ball falling on platforms... beware of falling into ground or ceiling!  
 https://github.com/makapuf/bitbox-rapidball
-
+<img src="https://github.com/makapuf/bitbox-rapidball/blob/master/screen.png?raw=true" alt="Mind the edges" width="50%" height="50%">
 
 * **Snake:** A snake-clone for the bitbox (one or two player), by lowagner
 https://github.com/lowagner/bitbox-snake  
