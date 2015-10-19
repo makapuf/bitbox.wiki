@@ -13,6 +13,7 @@ Platformers/reflex-based games
 
 * BBGunner, a duel between two players to the death:
 https://github.com/lowagner/bitbox-bbgunner
+![Picture of duel](https://github.com/lowagner/lowagner.github.io/blob/master/i/bbgunner.png)
 * Boulder Dash clone, mine those gems (and mind the boulders):  
 https://github.com/makapuf/bitbox-bdash
 * Game&Watch style Fire:  
