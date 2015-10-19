@@ -1,7 +1,7 @@
 SDK
 ===
 
-* Main SDK and samples (video player, crappy bird):  
+* Main SDK and examples (video player, crappy bird):  
 https://github.com/makapuf/bitbox
 
 
