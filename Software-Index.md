@@ -85,6 +85,7 @@ Emulators
 https://github.com/makapuf/bitboy
 
 #### Sinclair ZX Spectrum  
+![](https://raw.githubusercontent.com/makapuf/bitbox-spectrum/master/title.png)
 https://github.com/makapuf/bitbox-spectrum
 
 Music
