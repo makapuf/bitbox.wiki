@@ -93,6 +93,8 @@ Music
 * Amiga MOD player:  
 https://github.com/makapuf/bitbox-mod
 * Drum loop sequencer:  
+<img src="https://camo.githubusercontent.com/b591483e03d17b77724d93e0adbfff35b26cf508/687474703a2f2f692e696d6775722e636f6d2f536b54586f56472e706e67" width="320px">
+
 https://github.com/makapuf/beatblocks	
 * Tracker for chiptune engine (only missing load functionality on bitbox, but 100% on emulation):  
 https://github.com/pulkomandy/bitbox-chiptracker
