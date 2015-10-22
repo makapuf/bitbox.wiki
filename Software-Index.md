@@ -32,7 +32,7 @@ https://github.com/makapuf/bitbox-jump
 
 #### Polarity clone  
 Opposites attract and like charges repel:  
-<img src="https://github.com/makapuf/bitbox-polar/raw/master/doc/intro.png" alt="Polarizing!" width="50%" height="50%">  
+<img src="https://github.com/makapuf/bitbox-polar/raw/master/doc/level3.png" alt="Polarizing!" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-polar
 
 #### Rapid Ball  
