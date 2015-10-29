@@ -140,7 +140,7 @@ run st-util from texane (see uploading to the board) in a separate terminal whic
 
     st-util
 
-then run `arm-none-eabi-gdb` & connect to the remote
+then run `arm-none-eabi-gdb` & connect to the remote:  
     arm-none-eabi-gdb
     **(gdb)** target extended-remote :4242
 
