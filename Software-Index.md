@@ -70,7 +70,7 @@ https://github.com/pulkomandy/beamracer_btbx
 
 #### BitCaster  
 A raycasting game (just walking in a maze now):  
-<img src="https://raw.githubusercontent.com/makapuf/bitbox-bitcaster/master/screenshot.png" width="320px"> 
+<img src="https://raw.githubusercontent.com/makapuf/bitbox-bitcaster/master/screenshot.png" width="320px">  
 https://github.com/makapuf/bitbox-bitcaster
 
 #### Bomberman clone  
@@ -85,24 +85,27 @@ Emulators
 https://github.com/makapuf/bitboy
 
 #### Sinclair ZX Spectrum  
-![](https://raw.githubusercontent.com/makapuf/bitbox-spectrum/master/title.png)
+![](https://raw.githubusercontent.com/makapuf/bitbox-spectrum/master/title.png)  
 https://github.com/makapuf/bitbox-spectrum
 
 Music
 =====
 
-* Amiga MOD player:  
+#### Amiga MOD player 
 https://github.com/makapuf/bitbox-mod
-* Drum loop sequencer:  
-<img src="https://camo.githubusercontent.com/b591483e03d17b77724d93e0adbfff35b26cf508/687474703a2f2f692e696d6775722e636f6d2f536b54586f56472e706e67" width="320px">
 
+#### Drum loop sequencer  
+<img src="https://camo.githubusercontent.com/b591483e03d17b77724d93e0adbfff35b26cf508/687474703a2f2f692e696d6775722e636f6d2f536b54586f56472e706e67" width="320px">  
 https://github.com/makapuf/beatblocks	
-* Tracker for chiptune engine (only missing load functionality on bitbox, but 100% on emulation):  
+
+#### Tracker for chiptune engine  
+only missing load functionality on bitbox, but 100% on emulation:  
 https://github.com/pulkomandy/bitbox-chiptracker
 
 Misc.
 =====
 
-* Slideshow presenter, gives presentations on the bitbox from a PDF slideshow : 
-(including a presentation given at FOSDEM 2015)
+#### Slideshow presenter
+gives presentations on the bitbox from a PDF slideshow 
+(including a presentation given at FOSDEM 2015):  
 https://github.com/makapuf/bitbox-prez
