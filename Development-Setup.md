@@ -143,7 +143,7 @@ run st-util from texane (see uploading to the board) in a separate terminal whic
 then run `arm-none-eabi-gdb` & connect to the remote:  
 
     arm-none-eabi-gdb
-    **(gdb)** target extended-remote :4242
+    (gdb) target extended-remote :4242
 
 (I like to have a "make debug" ready in my command files to check I'm debugging the right binary)
 Don't forget to *load* your binary to the device
