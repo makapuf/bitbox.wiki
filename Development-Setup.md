@@ -146,9 +146,9 @@ then run `arm-none-eabi-gdb` & connect to the remote:
     (gdb) target extended-remote :4242
 
 (I like to have a "make debug" ready in my command files to check I'm debugging the right binary)
-Don't forget to *load* your binary to the device
+Don't forget to *load* your binary **in .elf format** to the device
 
-    load mygame.bin
+    load mygame.elf
 
 If you just modified your source code, you can do
 
