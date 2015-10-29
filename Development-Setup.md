@@ -1,4 +1,4 @@
-We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 13.04 Ubuntu, so adapt accordingly.
+We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 15.04 Ubuntu, so adapt accordingly.
 
 Please note that you can compile under [[Haiku OS|DevelopmentHaiku]] or even [[Windows|DevelopmentWindows]]
 
@@ -14,8 +14,8 @@ First, install some development tools; open a terminal and input
 ```bash
     sudo apt-get install build-essentials
     sudo apt-get update
-    sudo apt-get install gcc-arm-none-eabi
-    sudo apt-get install libsdl1.2-devel
+    sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
+    sudo apt-get install libsdl1.2-dev
 ```
 The last one is useful for creating the emulated versions of your games/kernels.
 
