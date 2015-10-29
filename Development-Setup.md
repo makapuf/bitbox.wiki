@@ -58,9 +58,11 @@ Disconnect the two jumpers on the Discovery to let it program the bitbox instead
 
 example commands (see the whole tutorial on flashing there)
 
-   st-flash write 0x8000000 mygame.bin (for flash)
+   st-flash write mygame.bin 0x08004000 # for flash, after it's done flashing then reset
 
-There is GUI option also in the recent versions of stlink
+You can also use `make stlink` in the game directory and it will do the above command for you.
+
+Note there is GUI option also in the recent versions of stlink, but makapuf has exposed most of the useful commands through `make`.
 
 ### Uploading directly to the board 
 
@@ -138,14 +140,14 @@ run st-util from texane (see uploading to the board) in a separate terminal whic
 
     st-util
 
-then run gdb & connect to the remote
-    gdb
+then run arm-none-eabi-gdb & connect to the remote
+    arm-none-eabi-gdb
     > target ext remote :4242
 
 (I like to have a "make debug" ready in my command files to check I'm debugging the right binary)
 Don't forget to *load* your binary to the device
 
-    load
+    load mygame.bin
 
 If you just modified your source code, you can do
 
