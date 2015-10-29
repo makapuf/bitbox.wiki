@@ -65,9 +65,6 @@ https://github.com/lowagner/bitbox-mmat
 Works in progress (WIP)
 -----------------------
 
-#### Outrun style racing  
-https://github.com/pulkomandy/beamracer_btbx	
-
 #### BitCaster  
 A raycasting game (just walking in a maze now):  
 <img src="https://raw.githubusercontent.com/makapuf/bitbox-bitcaster/master/screenshot.png" width="320px">  
@@ -75,6 +72,9 @@ https://github.com/makapuf/bitbox-bitcaster
 
 #### Bomberman clone  
 https://github.com/ludrao/bitbox-bomberman
+
+#### Outrun style racing  
+https://github.com/pulkomandy/beamracer_btbx	
 
 
 Emulators
