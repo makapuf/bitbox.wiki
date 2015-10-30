@@ -157,9 +157,16 @@ If you just modified your source code, you can do
     run
 
 don't forget to build your binaries including debug symbols with -g
+
+Sometimes, run won't do anything. Thus, just try to (c)ontinue and press reset on the board. The program is stopped at reset : position you breakpoints (using br <func name> by example) and type continue (or just c).
+
 then position breakpoints, disp values (including using stm32f4xx.h types direct from memory, ex :
 
     p *(GPIO_Type*) 0x4002000) to see all GPIOA registers
+
+To run step by step in your code, just run it and then press Ctrl-C. You'll have access to the command line so you can p(rint) values (in the current stack frame), bt to see  backtrace, up / down to move up/down the call stack, s(tep) one line, dis(assemble) current values ... 
+
+There is a GDB cheatsheet in the list of links below.
 
 # Links
 
@@ -169,6 +176,7 @@ http://www.wolinlabs.com/blog/linux.stm32.discovery.gcc.html
 http://fun-tech.se/stm32/
 http://www.triplespark.net/elec/pdev/arm/stm32.html (beware they're using JTAG )
 
+http://darkdust.net/files/GDB%20Cheat%20Sheet.pdf
 
 # What next?
 
