@@ -18,8 +18,9 @@
 
 ### ports / emulators:
 - [ ] gameboy emulator:  want to run roms from SD card, not from flash
-- [ ] NES emulator:  after getting it to work in the first place, also run roms from SD card
+- [ ] NES emulator:  after getting it to work in the first place, also run [small] roms from SD card
 - [ ] Uzebox emulator:  run ROMS from SD card - https://github.com/uzebox/uzebox
+- [ ] [Atari 2600 emulator](http://stella.sourceforge.net/)
 - [ ] ?
 
 ### porting an operating system
