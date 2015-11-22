@@ -19,6 +19,18 @@ First, install some development tools; open a terminal and input
 ```
 The last one is useful for creating the emulated versions of your games/kernels.
 
+Alternatively, using [https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded](this PPA) is generally more recent : 
+```bash
+    sudo apt-get remove binutils-arm-none-eabi gcc-arm-none-eabi
+    sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
+    sudo apt-get update
+    sudo apt-get install gcc-arm-none-eabi=4.9.3.2015q1-0utopic14
+or 
+    sudo apt-get install gcc-arm-none-eabi=4.9.3.2015q3-1wily1
+
+```
+
+
 ## Testing the compilation
 
 Get the sample bitbox SDK on the website, either via a `git clone https://github.com/makapuf/bitbox` or download the source and untar it.  Whatever directory you choose, do an `EXPORT BITBOX=/absolute/path/to/the/bitbox` in your .bashrc file, and make sure to `source ~/.bashrc` to add a BITBOX environment variable.
