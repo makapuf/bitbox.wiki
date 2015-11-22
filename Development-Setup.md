@@ -19,7 +19,8 @@ First, install some development tools; open a terminal and input
 ```
 The last one is useful for creating the emulated versions of your games/kernels.
 
-Alternatively, using [https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded](this PPA) is generally more recent : 
+Alternatively, using this PPA https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded is generally more recent : 
+
 ```bash
     sudo apt-get remove binutils-arm-none-eabi gcc-arm-none-eabi
     sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
