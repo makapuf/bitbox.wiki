@@ -28,7 +28,7 @@ load/save from one unique file (to SD or flash memory), possibly compressed
 execution engines
 --------------------
 
-must be able to recover source (no bytecode interpreter), but maybe we can store the AST only (or sth like that)
+must be able to recover source (no bytecode interpreter), but maybe we can store the AST only (or sth like that). Most 8-bit computers work with "tokenized" sources, where keywords are replaced with special bytes, numbers are encoded as int32, etc.
 
   platform   |  size                       | nice to use                |  implementation ease  |  gamedev ease   | implementations
  ----------- | --------------------------- | -------------------------- | --------------------- | ------------- | -----------
