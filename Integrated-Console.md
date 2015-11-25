@@ -35,7 +35,7 @@ must be able to recover source (no bytecode interpreter), but maybe we can store
   LUA        |  -- (min: 256k/64k) |  ++, known by many         |  + (already exists)   |  ++     | elua, lua, luajit     
   python     |  [256k/64k](http://forum.micropython.org/viewtopic.php?t=28)  tinypy does pyc         |                            |    ??                 |  ??    | [micropython](https://github.com/micropython/micropython) tinypy      
   forth      |  ++                         | -- weird syntax for some   |  see [Mako console](https://github.com/JohnEarnest/Mako)!   |  -    | [JonesForth](http://git.annexia.org/?p=jonesforth.git;a=blob_plain;f=jonesforth.S;hb=HEAD) 
-basic  | ++ | + | + | +   | [mmbasic](http://mmbasic.com/), [ubasic](https://github.com/adamdunkels/ubasic), [TinyBasicPlus](https://github.com/BleuLlama/TinyBasicPlus)
+basic        | ++ (94K/16K for mmbasic) | + | + | +   | [mmbasic](http://mmbasic.com/), [ubasic](https://github.com/adamdunkels/ubasic), [TinyBasicPlus](https://github.com/BleuLlama/TinyBasicPlus)
   Squirrel   |  ++                         | + C-like syntax, classes   |  ++                   |        | http://squirrel-lang.org/
   custom     |  ++                         | ? can                      |  --                   |  +           
 
