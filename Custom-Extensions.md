@@ -24,3 +24,5 @@ I/O
 - Arduino ?
 
 Other ideas there :  http://playground.arduino.cc/Main/InterfacingWithHardware
+
+The DVK501 board could be interfaced: http://www.waveshare.com/dvk501.htm
