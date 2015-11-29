@@ -63,22 +63,37 @@ At a setting of 10, we are close to the Atari ST "medium" resolution, or Amstrad
 
 We can also get much lower resolutions. A DMA divider of 42 will give us the same resolution as Amstrad CPC mode 0, with 1:2 pixel aspect ratio (wide pixels). We can go further down from there, until there is only 1 pixel left on each line. This means almost any sensible or crazy resolution can be achieved, and instead of the DMA interrupting the CPU every 6 cycles to get a byte from the RAM, it will be doing so only every 22, or 42 cycles, leaving more time for the CPU to do useful stuff.
 
+# Wiring
+
+|VGA|SCART|CTM|Name|
+|------|:------|:------|:------|
+|1     |15     |1      |Red|
+|2    |11      |2      |Green
+|3    |7        |3      |Blue
+|5    |*        |5      |GND
+|13  | 20    | 4     |Sync
+|14  | 16**    |N/C   |(VSync)
+
+Notes:
+ * Scart ground is on pins 18,5,9,13, and a few more.
+ * VGA pin 14 is normally vertical sync. We don't use that because our sync is composite. The SCART standard says we should put 1 to 3 volts on pin 16 to force it to RGB mode. Since the TV should have 75ohm impedence, we use a 160ohm resistor, giving us 1.05 volts. This gives us a 14mA load on the pin, which is ok (the STM32 can source up to 25mA). An higher resistor would sink less current but we would be below 1V. A lower resistor will result in more current going there, and the bitbox heating more (it become dangerous with values below 57 ohms).
+
+
 # Compatibility
 
 This has been tested on various devices:
 * Commodore 1084s (CRT): ok
 * Gonbes GBS8200 scandoubler: ok
 * Amstrad CTM 640 (CRT): ok, picture is a bit dark
-* Beko LCD TV: works, but output is noisy (grounding problem maybe?)
-* Linetech LCD TV: shows a white screen only - probably does not switch to RGB mode and tries to use composite
-* Philips "Hotel TV" (CRT): does not sync - probably missing a 270ohm resistor on the sync line
+* Beko LCD TV: ok
+* Linetech LCD TV: ok
+* Philips "Hotel TV" (CRT): does not sync - should try with a resistor on the hsync line to lower the voltage?
 
 # Next steps
  * Integrate into the kernel
  * Convert games and other software so they support these new video modes
  * Try to generate an interlaced picture and support interlaced modes in software (render even lines in one frame, odd lines in the next)
  * Try to generate a full composite output signal (with PAL color bursts and all the fun stuff)
- * Fix the compatibility issues encountered (try resistors, etc)
 
 # Where is the code!
 
