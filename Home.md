@@ -22,4 +22,9 @@ Here are some tutorials to start with Bitbox programming:
 
  * [[Game Input]]:  How to get button presses and ignore held buttons
 
+## Low-level kernel hacking
+For experienced developers only ;)
+
+ * [[15KHz Video generation]]: For use with SCART RGB or anything similar
+
 many more on the blog, need to get them here
