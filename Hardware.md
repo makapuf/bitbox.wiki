@@ -5,7 +5,7 @@ https://github.com/makapuf/bitbox/tree/master/hardware
 
 ## MCU
 
-* Cortex M4 STM32F407:  clockrate 168MHz, 192KB RAM.
+* Cortex M4 STM32F405:  clockrate 168MHz, 192KB RAM.
 
 ## Storage
 
