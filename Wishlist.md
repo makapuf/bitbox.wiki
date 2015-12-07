@@ -3,7 +3,7 @@
 - [ ] RPG/adventure
 - [ ] 3d air combat:  suggested code name, StarBox 8
 - [ ] doom-style FPS with raycasting
-- [ ] music player which can use user button input to change songs, perhaps vga output has neat sfx.
+- [ ] music player which can use user button input to change songs
 - [ ] ?
 
 ### utilities / libraries
