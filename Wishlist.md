@@ -3,6 +3,7 @@
 - [ ] RPG/adventure
 - [ ] 3d air combat:  suggested code name, StarBox 8
 - [ ] doom-style FPS with raycasting
+- [ ] music player which can use user button input to change songs, perhaps vga output has neat sfx.
 - [ ] ?
 
 ### utilities / libraries
@@ -41,6 +42,7 @@ some "stretch" goals or possible rewards:
   * NES style plastic case
   * aluminum case
 * battery powered option (maybe with a charger circuit thrown in)
+  * make a "headless" 8-bit music box (just plug in headphones, use user-button music player software)
 * some interesting UEXT modules:
   * piezo speaker
   * ethernet
