@@ -41,7 +41,7 @@ control a ball falling on platforms... beware of falling into ground or ceiling!
 https://github.com/makapuf/bitbox-rapidball
 
 #### Snake  
-A snake-clone for the bitbox (one or two player):
+A snake-clone for the bitbox (one or two player):  
 <img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Help those people escape" width="50%" height="50%">  
 https://github.com/lowagner/bitbox-snake  
 
