@@ -1,4 +1,5 @@
 # The Bitbox Micro
+![Bitbox micro logo](https://github.com/makapuf/bitbox/blob/master/hardware/logo_bbmicro.png?raw=true)
 
 ## TL;DR
 
@@ -40,7 +41,7 @@ The MCU used is a STM32f401CEU6  : it has a Cortex-M4F which is entirely compati
 
 The 256 colors that a Micro can show can be represented by a RRRGGBBL byte pixel. This outputs three 3bits RRR, GGL and BBL channels where the L bit is shared between G and B, allowing 8 levels of grey.
 
-An analysis of the palette is given [here](http://neil.franklin.ch/Info_Texts/DAC_Resolution_Colours.html).
+An analysis of the palette is given [here](https://github.com/makapuf/bitbox/blob/master/hardware/palette_analysis.png?raw=true) or [here](http://neil.franklin.ch/Info_Texts/DAC_Resolution_Colours.html).
 
 ## Using the Micro
 
