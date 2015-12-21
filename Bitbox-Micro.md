@@ -3,7 +3,9 @@
 
 ## TL;DR
 
-[[Connect]]  [[Flash]] [[FAQ]]
+[Upload games](https://github.com/makapuf/bitbox/wiki/Bitbox-Micro#uploading-binaries-to-the-micro)  
+[Develop games](https://github.com/makapuf/bitbox/wiki/Bitbox-Micro#developing-for-the-bitbox-micro)
+[FAQ](https://github.com/makapuf/bitbox/wiki/Bitbox-Micro#faq)
 
 ## Foreword
 
@@ -70,9 +72,25 @@ Those exist for Windows or Linux. For linux (your distro might have this package
 
  - Alternatively, you can flash your micro, and debug it, using the standard SWD 3 pin connector, while providing power to your bitbox micro using either usb power or 3.3v with gnd/pwr pins)
 
-
-
 ## Developing for the bitbox micro
 
 Development for the micro should be the same than for the Bitbox. 
-In fact, you'll be able (when it's ready) to just add MICRO=1 in your makefile and recompile your project and BAM ! It's made a binary for the Micro. (provided you stay within the micro specs, of course).
+You can compile the same game for the micro and bitbox (provided you stay within the micro specs, of course). The engines will be ported in time. The only differences are : 
+
+ - no button, gamepad_buttons[1] will always be 0 
+ - graphical interface is through 8-bit data (use vga_line, vga_odd and vga_frame as usual). notice that draw_buffer is u16[] for compatibility reasons. Just cast it to u8* to blit pixel by pixel.(you should really cast it to u32* for speed)
+ - sound is mono, so kernel interface is u8*
+ - not all modes are defined !
+
+In fact, you can then build you project the same, just change the makefile target.
+
+New targets include : 
+ - make $(NAME)_micro.bin (for just the micro)
+ - make stlink-micro (to upload to the target)
+ - make dfu-micro (to upload with dfu-util) to the micro
+ - make debug-micro (to use remote gdb + st-util) 
+
+note that a simple ```make``` will only make the emulator and the bitbox binary
+
+## FAQ
+...
