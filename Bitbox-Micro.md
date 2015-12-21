@@ -78,7 +78,7 @@ Development for the micro should be the same than for the Bitbox.
 You can compile the same game for the micro and bitbox (provided you stay within the micro specs, of course). The engines will be ported in time. The only differences are : 
 
  - no button, gamepad_buttons[1] will always be 0 
- - graphical interface is through 8-bit data (use vga_line, vga_odd and vga_frame as usual). notice that draw_buffer is u16[] for compatibility reasons. Just cast it to u8* to blit pixel by pixel.(you should really cast it to u32* for speed)
+ - graphical interface is through 8-bit data : For that, just define a graph_line8(void) instead of graph_line() callback (use vga_line, vga_odd and vga_frame as usual). :memo: Notice that draw_buffer is u16[] for compatibility reasons. Just cast it to u8* to blit pixel by pixel.(you should really cast it to u32* for speed). 
  - sound is mono, so kernel interface is u8*
  - not all modes are defined !
 
