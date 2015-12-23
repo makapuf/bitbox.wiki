@@ -31,6 +31,7 @@ is it possible to do these (or if not, some explanation...)
 - [ ] [contiki OS](http://hitmen.c02.at/html/tools_contiki.html)
 - [ ] [Free RTOS](http://www.freertos.org/FreeRTOS-for-STM32F4xx-Cortex-M4F-IAR.html)
 - [ ] [microkernel RTOS](https://github.com/echronos/echronos)
+- [ ] [NuttX RTOS](http://nuttx.org/)
 - [ ] ?
 
 ### kickstarter/indiegogo/crowdsupply
