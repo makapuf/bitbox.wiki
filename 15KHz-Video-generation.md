@@ -98,4 +98,5 @@ This has been tested on various devices:
 # Where is the code!
 
 You can get the patch to the bitbox kernel here: http://pulkomandy.tk/drop/bitbox_15KHz.diff
+This has been integrated in mainkernel since commit 22587f0 
 This will hopefully be integrated into the mainstream kernel soon!
