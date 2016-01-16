@@ -22,11 +22,35 @@ For a list of available games, see the [[Software Index]], and proceed as follow
 
 5.  Add power via microUSB or power pins.
 
-6.  Press user button, keep pressed and press reset button. The console will now load and boot the second bootloader. Select the game you want, press the button, wait while flashing and when the game is said to be OK, press reset.  Now the game is in flash memory, and will play anytime you start the bitbox, even without the SD card in.
+6.  Press the ```USER``` button, keep it pressed and press ```USER```+```RESET``` buttons. 
 
+- The console will now load and boot the second bootloader. 
+- Select the game you want, press the A button on the gamepad,
+- Wait while flashing and 
+- When the game is said to be OK, press ```RESET```. 
+
+Now the game is in flash memory, and will play anytime you start the bitbox, even without the SD card in.
+Press RESET alone to reset the console, RESET+USER to put it in bootloading mode.
 7. Play game.
 
 8. GOTO 6.
+
+## What if the second bootloader does not run ?
+
+The second bootloader is run from the SD card. Therefore it must be present (2nd_bootloader.bin) and working.
+
+If there is an issue, you'll see long and fast blinks. 
+
+
+| Nb of Blinks | Slow blinks (when) | Fast blinks (what) |
+|--------------|--------------------|--------------------|
+| 1 | Mount SD card | A hard error occurred in the low level disk I/O layer |
+| 2 | Open bootloader file | Assertion failed |
+| 3 | Read bootloader file | The physical drive cannot work |
+| 4 | n/a | Could not find the file |
+| 5 | n/a | Could not find the path |
+| 6 | n/a | The path name format is invalid |
+
 
 ## Going further
 
