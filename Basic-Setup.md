@@ -39,10 +39,10 @@ Press RESET alone to reset the console, RESET+USER to put it in bootloading mode
 
 The second bootloader is run from the SD card. Therefore it must be present (2nd_bootloader.bin) and working.
 
-If there is an issue, you'll see long and fast blinks. 
+If there is an issue, you'll see long and short blinks. 
 
 
-| Nb of Blinks | Slow blinks (when) | Fast blinks (what) |
+| Nb of Blinks | Long blinks (when) | Short blinks (what) |
 |--------------|--------------------|--------------------|
 | 1 | Mount SD card | A hard error occurred in the low level disk I/O layer |
 | 2 | Open bootloader file | Assertion failed |
