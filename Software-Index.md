@@ -62,6 +62,11 @@ memorize rows and columns of colors to put them back:
 <img src="https://github.com/lowagner/lowagner.github.io/blob/master/i/mmat.gif" height="50%" width="50%">  
 https://github.com/lowagner/bitbox-mmat
 
+#### Alter Ego
+A port to the bitbox micro (and the bitbox !) of a famous ZX / NES game ! 
+<img src="https://github.com/makapuf/bitbox-alterego/raw/master/screencast.gif">
+https://github.com/makapuf/bitbox-alterego
+
 Works in progress (WIP)
 -----------------------
 
