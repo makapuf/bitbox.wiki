@@ -67,20 +67,6 @@ A port to the bitbox micro (and the bitbox !) of a famous ZX / NES game !
 <img src="https://github.com/makapuf/bitbox-alterego/raw/master/screencast.gif">
 https://github.com/makapuf/bitbox-alterego
 
-Works in progress (WIP)
------------------------
-
-#### BitCaster  
-A raycasting game (just walking in a maze now):  
-<img src="https://raw.githubusercontent.com/makapuf/bitbox-bitcaster/master/screenshot.png" width="320px">  
-https://github.com/makapuf/bitbox-bitcaster
-
-#### Bomberman clone  
-https://github.com/ludrao/bitbox-bomberman
-
-#### Outrun style racing  
-https://github.com/pulkomandy/beamracer_btbx	
-
 
 Emulators
 =========
@@ -114,3 +100,30 @@ Misc.
 gives presentations on the bitbox from a PDF slideshow 
 (including a presentation given at FOSDEM 2015):  
 https://github.com/makapuf/bitbox-prez
+
+
+Works in progress (WIP)
+-----------------------
+
+Create your own games with some of these skeletons/prototypes!
+
+#### BitCaster  
+A raycasting game (just walking in a maze now):  
+<img src="https://raw.githubusercontent.com/makapuf/bitbox-bitcaster/master/screenshot.png" width="320px">  
+https://github.com/makapuf/bitbox-bitcaster
+
+#### Bomberman clone  
+https://github.com/ludrao/bitbox-bomberman
+
+#### Outrun style racing  
+https://github.com/pulkomandy/beamracer_btbx	
+
+#### Some prototype view modes
+
+Multimodes, 3d modes, etc.:    
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-modes/master/multimode320/multimode320.png" width="320px">   
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-modes/master/fullcolorbuffer3d/fullcolorbuffer3d.png" width="320px">   
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-modes/master/wireframe3d/wireframe3d.png" width="320px">   
+https://github.com/lowagner/bitbox-modes
+	
+
