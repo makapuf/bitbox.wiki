@@ -21,6 +21,14 @@ Mine those gems (and mind the boulders):
 <img src="https://raw.githubusercontent.com/makapuf/bitbox-bdash/master/web/bdash_demo.gif" alt="Boulder dashery" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-bdash  
 
+
+#### Dragon's lair (and potentially other fmv / qte games)
+The famous dragon's lair Full Motion Video game on the bitbox in ~ 200LoC / 50kB !  
+
+<img src="https://github.com/makapuf/bitbox-fmv/raw/master/dlair.jpeg?raw=true" alt="dragons lair" width="320px">  
+https://github.com/makapuf/bitbox-fmv
+
+
 #### Game & Watch style Fire  
 <img src="http://3.bp.blogspot.com/-y4zqlWs6mj0/UtXGJvGEJ5I/AAAAAAAAAC4/5wqTpH3myj8/s1600/firemen.png" alt="Help those people escape" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-fire  
@@ -42,7 +50,7 @@ https://github.com/makapuf/bitbox-rapidball
 
 #### Snake  
 A snake-clone for the bitbox (one or two player):  
-<img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Help those people escape" width="50%" height="50%">  
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Help those people escape" width="320px" >  
 https://github.com/lowagner/bitbox-snake  
 
 
