@@ -1,5 +1,5 @@
 # Notice
-**This section is in development and the BOX format will be introduced in the future. This page just presents what WILL be implemented and is currently under modification.**
+ > **This section is in development and the BOX format will be introduced in the future. This page just presents what WILL be implemented and is currently under modification.**
 
 # Goal
 The BOX file format aims at a simple binary distribution means for bitbox games.
@@ -13,9 +13,10 @@ Box files can be used in several ways.
 
 ## Main Bitbox 
 
-### Using Bitbox Bootloader
+### Main use case : Using Bitbox Bootloader
 
-This is the main use case : Put all you box files in the microSD, use them from the bitbox Bootloader to flash the game to the chip. 
+ - Put all you box files in the microSD
+ - use them from the bitbox Bootloader to flash the game to the chip. 
 
 ### Using a SWD adaptor + texane st-link (under linux) 
 
