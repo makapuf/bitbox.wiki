@@ -37,6 +37,7 @@ must be able to recover source (no bytecode interpreter), but maybe we can store
   forth      |  ++                         | -- weird syntax for some   |  see [Mako console](https://github.com/JohnEarnest/Mako)!   |  -    | [JonesForth](http://git.annexia.org/?p=jonesforth.git;a=blob_plain;f=jonesforth.S;hb=HEAD) 
 basic        | ++ (94K/16K for mmbasic) | + | + | +   | [mmbasic](http://mmbasic.com/), [ubasic](https://github.com/adamdunkels/ubasic), [TinyBasicPlus](https://github.com/BleuLlama/TinyBasicPlus)
   Squirrel   |  ++                         | + C-like syntax, classes   |  ++                   |        | http://squirrel-lang.org/
+  Javascript | 256k/92k                    | ++                         | + Espruino           |  +  | http://duktape.org/
   custom     |  ++                         | ? can                      |  --                   |  +           
 
 
