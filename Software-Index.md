@@ -87,6 +87,11 @@ https://github.com/makapuf/bitboy
 ![](https://raw.githubusercontent.com/makapuf/bitbox-spectrum/master/title.png)  
 https://github.com/makapuf/bitbox-spectrum
 
+#### Thomson MO5 emulator
+an emulator for the french 8-bit famous computer MO5 (runs on the micro)
+![](https://raw.githubusercontent.com/makapuf/bitbox-micromo/master/screen.png)  
+https://github.com/makapuf/bitbox-micromo
+
 Music
 =====
 
