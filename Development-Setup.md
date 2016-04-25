@@ -12,7 +12,7 @@ Next, we're going to install a cross compiler, namely a version of GCC running o
 
 First, install some development tools; open a terminal and input
 ```bash
-    sudo apt-get install build-essentials
+    sudo apt-get install build-essential
     sudo apt-get update
     sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
     sudo apt-get install libsdl1.2-dev
