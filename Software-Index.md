@@ -127,6 +127,7 @@ https://github.com/makapuf/bitbox-bitcaster
 
 #### Bomberman clone  
 https://github.com/ludrao/bitbox-bomberman
+<img src="https://github.com/ludrao/bitbox-bomberman/raw/master/art/screenshot1.png"/>
 
 #### Outrun style racing  
 https://github.com/pulkomandy/beamracer_btbx	
