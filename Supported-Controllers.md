@@ -8,6 +8,7 @@ Compatibility is pretty good!
   * Thrustmaster Firestorm - but with no select/start button (???)
   * Trust GXT 24 
   * Cheap SNES gamepads, also NES gamepads probably
+  * Gembird JPD Shockforce
 * Game controllers that do not work:
   * PS3 dualshock 3 ([currently not working](https://github.com/makapuf/bitbox/issues/6))
   * Logitech Precision Gamepad ([currently not working](https://github.com/makapuf/bitbox/issues/8))
