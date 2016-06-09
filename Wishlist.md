@@ -32,6 +32,7 @@ is it possible to do these (or if not, some explanation...)
 - [ ] [Free RTOS](http://www.freertos.org/FreeRTOS-for-STM32F4xx-Cortex-M4F-IAR.html)
 - [ ] [microkernel RTOS](https://github.com/echronos/echronos)
 - [ ] [NuttX RTOS](http://nuttx.org/)
+- [ ] [Frosted](https://github.com/insane-adding-machines/frosted)
 - [ ] ?
 
 ### kickstarter/indiegogo/crowdsupply
