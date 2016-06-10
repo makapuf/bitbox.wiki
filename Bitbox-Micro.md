@@ -60,7 +60,7 @@ The bitbox micro has the following plugs :
 | Top | SWD Clk | SWD IO  | GND | Boot 0   |
 | Bottom |UART Tx  | UART Rx | GND | Vcc 3.3v |  
 
-You can see that Vcc 3.3v can be used either for connection to Boot0 - more about that just after - or for powering the bitbox micro. **Be careful : DON'T put more than 3.7V there ( NO 5V ! )** since it's UNREGULATED. This allow the double function for Boot0 and powering in. (You can run on batteries).
+> You can see that Vcc 3.3v can be used either for connection to Boot0 - more about that just after - or for powering the bitbox micro. **Be careful : DON'T put more than 3.7V there ( NO 5V ! )** since it's UNREGULATED. This allow the double function for Boot0 and powering in. (You can run on batteries). *However*, also note that in that case USB devices will not be properly powered by bitbox and so will most often not work when bitbox is powered this way.
 
 ### Uploading binaries to the micro
 
