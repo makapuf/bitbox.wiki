@@ -25,7 +25,6 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | waveform | `∿, ∧∨, //, ..., #-, ...` | sine, triangle, saw, square, and various noise waveforms |
 | volume | `VX`, with `X=0-f` | sets instrument volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
-| randomize | `RX`, with `X=0-f` | randomizes the parameter of the command at location `X` |
 | wait | `WX`, with `X=0-f` | pauses command evaluation for `X` frames (still plays notes if applicable) |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
@@ -35,6 +34,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | bitcrush | `◣X`, with `X=0-f` | crunches the sound a bit.  only values `X<=7` make sense. |
 | duty | `ΓX`, with `X=0-f` | sets the point at which pulse wave transitions from min to max (`X=8` is a square wave) |
 | duty delta | `ΔX`, with `X=0-f` | sets the change-in-duty-over-time to X units |
+| randomize | `RX`, with `X=0-f` | randomizes the parameter of the command at location `X` |
 | jump | `JX`, with `X=0-f` | jump to track command `X`.  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
 
 
@@ -87,3 +87,27 @@ Our final example instrument uses arpeggios to sound fancy (lifted from [LFT's c
 |  d:  |  `J7`  | jump back to command 7 |
 
 It fades out over time, which is a nice effect.  Try adding some randomizer commands to see what you can come up with!
+
+
+### Track Editor
+
+WARNING!  Editor in Flux!  These are not guaranteed to be the track commands:
+
+| name | values | description |
+|------|--------|-------------|
+| break |  `00`  | ends the track commands early |
+| absolute octave | `OX`, with `X=0-f` | |
+| relative octave | `+X`, with `X=0-f` | `0-7` are positive changes, and `8-15` being negative |
+| volume | `VX`, with `X=0-f` | sets track volume |
+| note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
+| wait | `WX`, with `X=0-f` | pauses command evaluation for `X`*song_speed frames (still plays notes if applicable) |
+| fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units (1 unit of volume per beat, i.e. song_speed frames) |
+| fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
+| vibrato depth | `~X`, with `X=0-f` | the bigger `X` is, the wider the frequency swing in vibrato |
+| vibrato rate | `𝜈X`, with `X=0-f` | the bigger `X` is, the faster the vibrato frequency |
+| inertia | `iX`, with `X=0-f` | note slides |
+| transpose | `TX`, with `X=0-f` | GLOBAL transpose song, with possible major/minor flips.  `T0` flips major/minor |
+| ??bend | `BX`, with `X=0-f` | pitch bend.  hit a note and go up (`X=0-7`) or down (`X=8-15`) |
+| song speed | `SX`, with `X=0-f` | change song_speed to `16-X`. |
+| randomize | `RX`, with `X=0-f` | randomizes the parameter of the command at location `X` |
+| jump | `JX`, with `X=0-f` | jump to track command `X`.  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
