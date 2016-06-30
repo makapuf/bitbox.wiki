@@ -38,7 +38,20 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 
 #### Example Instruments
 
-The following instrument uses random wavefunctions to sound edgy and percussive:
+The first instrument sounds eerie and ghostly:
+
+| position | command | description |
+|-----|---------|-------------|
+|  0:  |   `C`     | play a C note |
+|  1:  |  `∿`    | sine waves are the eeriest |
+|  2:  |  `if`   | set a high inertia, so notes will slide around |
+|  3:  |  `Wf`   | wait 15 frames |
+|  4:  |  `~3`   | start a vibrato |
+|  5:  |  `Wf`   | wait 15 frames |
+|  6:  |  `Wf`   | wait 15 frames |
+|  7:  |  `>1`   | fade out slowly |
+
+The next instrument uses random wavefunctions to sound edgy and percussive:
 
 | position | command | description |
 |-----|---------|-------------|
@@ -49,3 +62,26 @@ The following instrument uses random wavefunctions to sound edgy and percussive:
 |  4:  |  `J0`   | jump back to command 0 |
 
 Homework:  change one parameter in the above instrument to make the "computer-blinky-noisey" sounds from early movies/shows with computers in the scene.  (Though you may also want to decrease the wait to make it sound like it's processing faster.)
+
+The randomize command is an excellent command, and it can be applied to every other command (besides break).  It can even be applied to itself, or to another randomize command.
+
+Our final example instrument uses arpeggios to sound fancy (lifted from [LFT's chiptracker](http://www.linusakesson.net/hardware/chiptune.php)):
+
+| position | command | description |
+|-----|---------|-------------|
+|  0:  |   `#_`     | start with white noise |
+|  1:  |  `W3`    | wa |
+|  2:  |  `_Π`   | switch to square wave |
+|  3:  |  `Δ6`   | change the wave's duty |
+|  4:  |  `>1`   | fade out slowly |
+|  5:  |  `C`   | hit high C |
+|  6:  |  `W3`   | wait 3 frames |
+|  7:  |  `G`   | hit G |
+|  8:  |  `W3`   | wait 3 frames |
+|  9:  |  `Eb`   | hit E flat |
+|  a:  |  `W3`   | wait 3 frames |
+|  b:  |  `C`   | hit C |
+|  c:  |  `W3`  | wait 3 frames |
+|  d:  |  `J7`  | jump back to command 7 |
+
+It fades out over time, which is a nice effect.  Try adding some randomizer commands to see what you can come up with!
