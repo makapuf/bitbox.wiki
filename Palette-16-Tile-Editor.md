@@ -8,7 +8,9 @@ Hit select to change edit-mode.
 
 ### Instrument Editor
 
-If you're trying to make an instrument and it doesn't make any sound, make sure to add a *note*.  For the melodic waveforms (sine wave, triangle, saw, or square wave), you need to add a note for it to make sound.  (Also should ensure a nonzero volume, but each time you hit a note the volume is set to some default, though you can easily change it from there.)  For the noise waveforms (white noise, red noise, violet noise), you don't need to specify a note, the noise will begin when the noise waveform is encountered in the instrument command list.
+An instrument is made up of 16 or fewer instrument commands, which specify which sounds to play and when.  It takes some getting used to, but the commands are very powerful.
+
+When editing an instrument, and it doesn't make any sound, make sure to add a *note*.  The melodic waveforms (sine wave, triangle, saw, or square wave) require a note to sound.  (Also ensure a nonzero volume, but each time a note is hit the volume is set to some default.)  For the noise waveforms (white noise, red noise, violet noise), a note is not required; the noise will begin when the noise waveform is encountered in the instrument command list.
 
 Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or volumes or anything really.  The instrument commands are all parsed immediately unless there is a wait.  
 
@@ -32,3 +34,18 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | duty | `ΓX`, with `X=0-f` | sets the point at which pulse wave transitions from min to max (`X=8` is a square wave) |
 | duty delta | `ΔX`, with `X=0-f` | sets the change-in-duty-over-time to X units |
 | jump | `JX`, with `X=0-f` | jump to track command `X`.  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
+
+
+#### Example Instruments
+
+The following instrument uses random wavefunctions to sound edgy and percussive:
+
+| position | command | description |
+|-----|---------|-------------|
+|  0:  |   `C`     | play a C note |
+|  1:  |  `∿`    | start with any random waveform |
+|  2:  |  `W7`   | wait for some amount of time |
+|  3:  |  `R1`   | randomize command 1 (the waveform) |
+|  4:  |  `J0`   | jump back to command 0 |
+
+Homework:  change one parameter in the above instrument to make the "computer-blinky-noisey" sounds from early movies/shows with computers in the scene.
