@@ -4,7 +4,9 @@ Development can be read up on at the [Pyra forums](https://pyra-handheld.com/boa
 
 ## User Manual
 
-Hit select to change edit-mode.
+Hit select to change the mode, and other buttons are mostly well documented.
+
+![Flow chart](https://raw.githubusercontent.com/lowagner/bitbox-modes/master/palette16tile/Navigation.png)
 
 ### Instrument Editor
 
