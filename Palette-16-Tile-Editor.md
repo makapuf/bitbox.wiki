@@ -43,9 +43,9 @@ The following instrument uses random wavefunctions to sound edgy and percussive:
 | position | command | description |
 |-----|---------|-------------|
 |  0:  |   `C`     | play a C note |
-|  1:  |  `∿`    | start with any random waveform |
+|  1:  |  `∿`    | start with some arbitrary waveform |
 |  2:  |  `W7`   | wait for some amount of time |
 |  3:  |  `R1`   | randomize command 1 (the waveform) |
 |  4:  |  `J0`   | jump back to command 0 |
 
-Homework:  change one parameter in the above instrument to make the "computer-blinky-noisey" sounds from early movies/shows with computers in the scene.
+Homework:  change one parameter in the above instrument to make the "computer-blinky-noisey" sounds from early movies/shows with computers in the scene.  (Though you may also want to decrease the wait to make it sound like it's processing faster.)
