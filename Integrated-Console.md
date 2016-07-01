@@ -40,4 +40,4 @@ basic        | ++ (94K/16K for mmbasic) | + | + | +   | [mmbasic](http://mmbasic
   Javascript | 256k/92k or less            | ++                         | + |  +  | [JerryScript](https://github.com/Samsung/jerryscript), [Espruino](https://github.com/espruino/Espruino), [duktape](http://duktape.org/) 
   custom     |  ++                         | ? can                      |  --                   |  +           
 
-
+Interesting read: [the picobit scheme system](http://www.ccs.neu.edu/home/stamourv/papers/picobit.pdf) however the compiler to bytecode is targeted to be running on PC, not on device. The VM is interesting though.
