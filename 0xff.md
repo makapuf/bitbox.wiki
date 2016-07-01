@@ -19,6 +19,12 @@ This idea of a game encoded on an image is not mine, it originates from the [SIP
 Let's see how a whole game can be coded in an image in 0xFF.
 
 
+![level](0xff_level.png)
+
+![demo](0xff_demo.gif)
+
+
+
 Generic format and setting your image editor
 =============================================
 
