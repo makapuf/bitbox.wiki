@@ -28,8 +28,8 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | wait | `WX`, with `X=0-f` | pauses command evaluation for `X` frames (still plays notes if applicable) |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
-| vibrato depth | `~X`, with `X=0-f` | the bigger `X` is, the wider the frequency swing in vibrato |
-| vibrato rate | `𝜈X`, with `X=0-f` | the bigger `X` is, the faster the vibrato frequency |
+| vibrato | `~X`, with `X=0-f` | smaller two bits of `X` (0,1,2,3) correspond to vibrato rate, second two bits (0,4,8,c) correspond to vibrato depth/amplitude |
+| bend | `╯X`, with `X=0-7`, or `╮X` with `X=1-8` | frequency bends up or down, faster with increasing `X`. |
 | note inertia | `iX`, with `X=0-f` | the bigger `X` is, the more the instrument will slide between notes |
 | bitcrush | `◣X`, with `X=0-f` | crunches the sound a bit.  only values `X<=7` make sense. |
 | duty | `ΓX`, with `X=0-f` | sets the point at which pulse wave transitions from min to max (`X=8` is a square wave) |
@@ -48,7 +48,7 @@ The first instrument sounds eerie and ghostly:
 |  1:  |  `∿`    | sine waves are the eeriest |
 |  2:  |  `if`   | set a high inertia, so notes will slide around |
 |  3:  |  `Wf`   | wait 15 frames |
-|  4:  |  `~3`   | start a vibrato |
+|  4:  |  `~c`   | start a vibrato |
 |  5:  |  `Wf`   | wait 15 frames |
 |  6:  |  `Wf`   | wait 15 frames |
 |  7:  |  `>1`   | fade out slowly |
@@ -104,7 +104,7 @@ Mostly cemented down.  A track "tick" is the smallest unit of time that you can 
 | fill | `FX`, with `X=0-f` | pauses command evaluation until track has reached `4*X` ticks (still sounds last note if applicable), or does not pause if that time has passed |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units (1 unit of volume per tick) |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
-| vibrato | `~X`, with `X=0-f` | the frequency is set by the least significant two bits (0-3), and the depth is set by the most significant two bits (0, 4, 8, c). |
+| vibrato | `~X`, with `X=0-f` | the amplitude is set by the least significant two bits (0-3), and the rate is set by the most significant two bits (0, 4, 8, c). |
 | inertia | `iX`, with `X=0-f` | note slides |
 | transpose | `TX`, with `X=0-f` | GLOBAL transpose song.  `T0` resets to no transpose, anything else adds to `song_transpose` mod 12. |
 | speed | `SX`, with `X=0-f` | set song speed (`song_speed = 16-X`), larger X is a faster song (smaller tick size) |
