@@ -29,7 +29,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
 | vibrato | `~X`, with `X=0-f` | smaller two bits of `X` (0,1,2,3) correspond to vibrato amplitude, second two bits (0,4,8,c) correspond to vibrato rate |
-| bend | `╯X`, with `X=0-7`, or `╮X` with `X=1-8` | frequency bends up or down, faster with increasing `X`. |
+| bend | `╯X`, with `X=0-7`, or `╮X` with `X=1-8` | frequency bends up `╯` or down `╮`, faster with increasing `X`. |
 | note inertia | `iX`, with `X=0-f` | the bigger `X` is, the more the instrument will slide between notes |
 | bitcrush | `◣X`, with `X=0-f` | crunches the sound a bit.  only values `X<=7` make sense. |
 | duty | `ΓX`, with `X=0-f` | sets the point at which pulse wave transitions from min to max (`X=8` is a square wave) |
