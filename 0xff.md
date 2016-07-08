@@ -201,7 +201,21 @@ A pattern is 16 steps like a mini piano roll
 Whole songs can be specified by level. A song references a list of patterns by its pixel to tile mapping. A tile on the right of the pixel can be used to define a 
 
 # Reference
-### positions
+
+### levels 
+
+
+
+### object types
+
+position | property | comment 
+--------- | --------- | -------
+0 | color | color to prepresent object on tilemap. TRANSPARENT if this object type is undefined
+1 | movement | type of movement (see object movements)
+2 | collision | type of collision - sprite_collide (see object collisions table)
+3 | spawn | type of sprite spawned when this object dies
+4..7 | reserved | leave transparent.
+
 
 ### terrains
 
