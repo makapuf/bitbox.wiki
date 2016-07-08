@@ -9,7 +9,7 @@ Having a mini DIY game console to play games on is very cool and making games on
  - Being compatible with many tools (ie not needing special uncommon tooling).
  - Be simple to modify a game, transmit it and play it !
 
-0xFF is a project I created to cover this. The idea is to create a side-platformer/shooter/.. game engine using a single 256x256 8bpp image as game data (hence the name, since 0xFF is 255 in hexadecimal and all data in the game can be expressed as a number between 0 and 255), which is able to run on a PC, a Bitbox console (loading from microSD) as well as a micro bitbox (embedding several games in the internal flash).
+0xFF is a project I created to cover this. The idea is to create a side-platformer/shooter/.. game engine using a single 256x256 8bpp image as game data (hence the name, since 0xFF is 255 in hexadecimal and all data in those games can be expressed as a number between 0 and 255 : colors, positions x and y, tiles, ...), which is able to run on a PC, a Bitbox console (loading from microSD) as well as a micro bitbox (embedding several games in the internal flash).
 
 The kind of games we're talking about here are [tile-based games](https://en.wikipedia.org/wiki/Tile-based_video_game).
 
@@ -205,6 +205,16 @@ Whole songs can be specified by level. A song references a list of patterns by i
 
 ### terrains
 
+name | terrain_id | description
+------| -------| -----
+terrain_empty | 87 | empty
+terrain_animated_empty | 86 | 4 frames animated but behaves like empty. TileID will be +1 % 4 each 32 frames
+terrain_obstacle | 104 | blocks user fro left or right  
+terrain_kill | 240 | kills when touch it 
+terrain_ladder | 147 | can go up, down even with gravity
+terrain_ice | 151 | cannot stop on X, but can jump 
+terrain_platform | 136 | cannot fall but can go through up or sideways
+
 
 ### object movements
 
@@ -246,7 +256,7 @@ col_life | 25 | green, gives a life and disappear with explosion animation
 col_key |  137 | gives a key
 
 
-### black mapper terrains / tiles
+### Black mapper terrains / tiles
 
 #### Terrain types 
 
