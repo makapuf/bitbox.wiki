@@ -12,7 +12,7 @@ Hit select to change the mode, and other buttons are mostly well documented.
 
 An instrument is made up of 16 or fewer instrument commands, which specify which sounds to play and when.  It takes some getting used to, but the commands are very powerful.
 
-When editing an instrument, and it doesn't make any sound, make sure to add a *note*.  The melodic waveforms (sine wave, triangle, saw, or square wave) require a note to sound.  (Also ensure a nonzero volume, but each time a note is hit the volume is set to some default.)  For the noise waveforms (white noise, red noise, violet noise), a note is not required; the noise will begin when the noise waveform is encountered in the instrument command list.
+When editing an instrument, and it doesn't make any sound, make sure to add a *note*.  The melodic waveforms (sine wave, triangle, saw, or square wave) require a note to sound.  (Also ensure a nonzero volume, but each time a note is hit the instrument volume is set to some default.)  For the noise waveforms (white noise, red noise, violet noise), a note is not required; the noise will begin when the noise waveform is encountered in the instrument command list.
 
 Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or volumes or anything really.  The instrument commands are all parsed simultaneously unless there is a wait.  
 
@@ -25,7 +25,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | waveform | `∿, ∧∨, //, ..., #-, ...` | sine, triangle, saw, square, and various noise waveforms |
 | volume | `VX`, with `X=0-f` | sets instrument volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
-| wait | `WX`, with `X=0-f` | pauses command evaluation for `X` frames (still plays notes if applicable) |
+| wait | `WX`, with `X=1-G` | pauses command evaluation for `X` frames (still plays notes if applicable) |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
 | vibrato | `~X`, with `X=0-f` | smaller two bits of `X` (0,1,2,3) correspond to vibrato amplitude, second two bits (0,4,8,c) correspond to vibrato rate |
@@ -93,15 +93,18 @@ It fades out over time, which is a nice effect.  Try adding some randomizer comm
 
 Mostly cemented down.  A track "tick" is the smallest unit of time that you can play one note and then play a different note, based on the track editor.  This boils down to exactly `song_speed` frames.  The track length (like a measure length) is measured in how many of these ticks, from 4 to 64 (in steps of 4).
 
+**IMPORTANT!**  When attempting to play notes, add a nonzero track volume.  You may also want to set the octave using the commands below, and the instrument.
+
+
 | name | values | description |
 |------|--------|-------------|
-| break |  `00`  | ends the track commands early |
+| break |  `04-64`  | breaks/fills until absolute time, or quits track commands if equal/ahead |
 | octave | `OX`, with `X=0-6`, `==`, `+X` or `-X`, `/X` or `\X` with `X=1-2`  | absolute octave `OX`, reset to instrument value `==`, or relative changes (`+X` or `-X` with ceiling, `/X` or `\X` for wrap around)|
 | instrument | `IX`, with `X=0-3` | switch to instrument `X` |
 | volume | `VX`, with `X=0-f` | sets track volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
 | wait | `WX`, with `X=0-f` | pauses command evaluation for `X` ticks (still sounds last note if applicable) |
-| fill | `FX`, with `X=0-f` | pauses command evaluation until track has reached `4*X` ticks (still sounds last note if applicable), or does not pause if that time has passed |
+| note and wait | `NX`, with `X=0-f` | hits a note relative to last previous note (0, 4, 8, c) -> (0, +1, +2, -1) semitones and then waits (0,1,2,3) -> (1, 2, 3, 4) ticks; e.g. 5 means play a note up from previous, and then wait 2 ticks. |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units (1 unit of volume per tick) |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
 | vibrato | `~X`, with `X=0-f` | the amplitude is set by the least significant two bits (0-3), and the rate is set by the most significant two bits (0, 4, 8, c). |
