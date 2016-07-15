@@ -10,7 +10,7 @@ Hit select to change the mode, and other buttons are mostly well documented.
 
 ### Instrument Editor
 
-An instrument is made up of 16 or fewer instrument commands, which specify which sounds to play and when.  It takes some getting used to, but the commands are very powerful.
+An instrument is made up of 16 or fewer instrument commands, which specify which sounds to play and when.  It takes some getting used to, but the commands are very powerful.  You can specify up to 16 instruments, but there are only 4 "players".  Each player can play any instrument, so they are a versatile quartet.
 
 When editing an instrument, and it doesn't make any sound, make sure to add a *note*.  The melodic waveforms (sine wave, triangle, saw, or square wave) require a note to sound.  (Also ensure a nonzero volume, but each time a note is hit the instrument volume is set to some default.)  For the noise waveforms (white noise, red noise, violet noise), a note is not required; the noise will begin when the noise waveform is encountered in the instrument command list.
 
@@ -91,10 +91,15 @@ It fades out over time, which is a nice effect.  Try adding some randomizer comm
 
 ### Track Editor
 
-Mostly cemented down.  A track "tick" is the smallest unit of time that you can play one note and then play a different note, based on the track editor.  This boils down to exactly `song_speed` frames.  The track length (like a measure length) is measured in how many of these ticks, from 4 to 64 (in steps of 4).
+The track editor is much like the instrument editor; you use commands to play notes, adjust the volume, etc.  It's a little like a MIDI specification, since you need to put notes in relative to each other (with waits).  
 
-**IMPORTANT!**  When attempting to play notes, add a nonzero track volume.  You may also want to set the octave using the commands below, and the instrument.
+There are three main differences between the instrument and the track editor:
 
+1.  The smallest unit of time on a track is called a "tick".  You can't specify one note and then another in any shorter time than one tick (`W1` in between each note).  One track tick is exactly `song_speed` frames, if you want to sync things up with your instrument command waits (which are in frames).  The track length (like a measure length) is measured in how many of these ticks, from 4 to 64 (in steps of 4).
+
+2.  **IMPORTANT!**  When attempting to play notes, you need a nonzero track volume at the beginning of your track, for *all* tracks.  You may also want to set the octave using the commands below, and the instrument.  On the instrument editor, a default volume can be assumed, but on the track editor, it *must* be specified.
+
+3.  There is room for 32 track commands as opposed to 16 instrument commands.  This means you can play up to 31 track notes (using the volume `V` command, then 31 `N` commands, see below).  If you need more, put fancy arpeggios/grooves in your instrument commands, and then use fewer track notes.
 
 | name | values | description |
 |------|--------|-------------|
