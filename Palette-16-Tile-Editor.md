@@ -111,5 +111,5 @@ Mostly cemented down.  A track "tick" is the smallest unit of time that you can 
 | inertia | `iX`, with `X=0-f` | note slides |
 | transpose | `TX`, with `X=0-f` | GLOBAL transpose song.  `T0` resets to no transpose, anything else adds to `song_transpose` mod 12. |
 | speed | `SX`, with `X=0-f` | set song speed (`song_speed = 16-X`), larger X is a faster song (smaller tick size) |
-| length | `LX`, with `X=1-g` | set track length to `4*X` ticks |
+| length | `LX`, with `X=1-G` | set track length to `4*X` ticks |
 | randomize | `RX`, with `X=0-v` | randomizes the parameter of the command at location `X` |
