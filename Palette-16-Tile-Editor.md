@@ -20,7 +20,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 
 | name | values | description |
 |------|--------|-----------------------|
-| break |  `04-64`  | ends the instrument commands early if the track position is less than the parameter |
+| break |  `04-64`  | ends the instrument commands early if the track position is less than the parameter.  note 64 quits always, since max track length is 64. |
 | side | `sh, L_, _R, LR` | puts audio output into left/right channels (or none, shh) |
 | waveform | `∿, ∧∨, //, ..., #-, ...` | sine, triangle, saw, square, and various noise waveforms |
 | volume | `VX`, with `X=0-f` | sets instrument volume |
