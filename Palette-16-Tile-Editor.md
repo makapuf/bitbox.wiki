@@ -20,7 +20,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 
 | name | values | description |
 |------|--------|-----------------------|
-| break |  `00`  | ends the instrument commands early |
+| break |  `04-64`  | ends the instrument commands early if the track position is less than the parameter |
 | side | `sh, L_, _R, LR` | puts audio output into left/right channels (or none, shh) |
 | waveform | `∿, ∧∨, //, ..., #-, ...` | sine, triangle, saw, square, and various noise waveforms |
 | volume | `VX`, with `X=0-f` | sets instrument volume |
@@ -95,7 +95,7 @@ The track editor is much like the instrument editor; you use commands to play no
 
 There are three main differences between the instrument and the track editor:
 
-1.  The smallest unit of time on a track is called a "tick".  You can't specify one note and then another in any shorter time than one tick (`W1` in between each note).  One track tick is exactly `song_speed` frames, if you want to sync things up with your instrument command waits (which are in frames).  The track length (like a measure length) is measured in how many of these ticks, from 4 to 64 (in steps of 4).
+1.  The smallest unit of time on a track is called a "tick".  You can't specify one note and then another in any shorter time than one tick (`W1` in between each note).  The actual duration of a tick depends on the song speed (if you want to sync things up with your instrument command waits).  The track length, like a measure length, is measured in how many of these ticks, from 4 to 64 (in steps of 4).
 
 2.  **IMPORTANT!**  When attempting to play notes, you need a nonzero track volume at the beginning of your track, for *all* tracks.  You may also want to set the octave using the commands below, and the instrument.  On the instrument editor, a default volume can be assumed, but on the track editor, it *must* be specified.
 
@@ -103,9 +103,9 @@ There are three main differences between the instrument and the track editor:
 
 | name | values | description |
 |------|--------|-------------|
-| break |  `04-64`  | breaks/fills until absolute time, or quits track commands if equal/ahead |
+| break |  `00-60`  | waits until the track position given, or quits track commands if that time is now or passed |
 | octave | `OX`, with `X=0-6`, `==`, `+X` or `-X`, `/X` or `\X` with `X=1-2`  | absolute octave `OX`, reset to instrument value `==`, or relative changes (`+X` or `-X` with ceiling, `/X` or `\X` for wrap around)|
-| instrument | `IX`, with `X=0-3` | switch to instrument `X` |
+| instrument | `IX`, with `X=0-15` | switch to instrument `X` |
 | volume | `VX`, with `X=0-f` | sets track volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
 | wait | `WX`, with `X=0-f` | pauses command evaluation for `X` ticks (still sounds last note if applicable) |
