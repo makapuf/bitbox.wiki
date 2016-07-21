@@ -25,7 +25,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | waveform | `∿, ∧∨, //, ..., #-, ...` | sine, triangle, saw, square, and various noise waveforms |
 | volume | `VX`, with `X=0-f` | sets instrument volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
-| wait | `WX`, with `X=1-G` | pauses command evaluation for `X` frames (still plays notes if applicable) |
+| wait | `WX`, with `X=1-g` | pauses command evaluation for `X` frames (still plays notes if applicable) |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
 | vibrato | `~X`, with `X=0-f` | smaller two bits of `X` (0,1,2,3) correspond to vibrato amplitude, second two bits (0,4,8,c) correspond to vibrato rate |
@@ -108,7 +108,7 @@ There are three main differences between the instrument and the track editor:
 | instrument | `IX`, with `X=0-15` | switch to instrument `X` |
 | volume | `VX`, with `X=0-f` | sets track volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
-| wait | `WX`, with `X=0-f` | pauses command evaluation for `X` ticks (still sounds last note if applicable) |
+| wait | `WX`, with `X=1-g` | pauses command evaluation for `X` ticks (still sounds last note if applicable) |
 | note and wait | `NX`, with `X=0-f` | hits a note relative to last previous note (0, 4, 8, c) -> (0, +1, +2, -1) semitones and then waits (0,1,2,3) -> (1, 2, 3, 4) ticks; e.g. 5 means play a note up from previous, and then wait 2 ticks. |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units (1 unit of volume per tick) |
 | fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
@@ -116,5 +116,5 @@ There are three main differences between the instrument and the track editor:
 | inertia | `iX`, with `X=0-f` | note slides |
 | transpose | `TX`, with `X=0-f` | GLOBAL transpose song.  `T0` resets to no transpose, anything else adds to `song_transpose` mod 12. |
 | speed | `SX`, with `X=0-f` | set song speed (`song_speed = 16-X`), larger X is a faster song (smaller tick size) |
-| length | `LX`, with `X=1-G` | set track length to `4*X` ticks |
+| length | `LX`, with `X=1-g` | set track length to `4*X` ticks |
 | randomize | `RX`, with `X=0-v` | randomizes the parameter of the command at location `X` |
