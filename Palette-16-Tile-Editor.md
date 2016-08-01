@@ -72,7 +72,7 @@ Our final example instrument uses arpeggios to sound fancy (lifted from [LFT's c
 | position | command | description |
 |-----|---------|-------------|
 |  0:  |   `#_`     | start with white noise |
-|  1:  |  `W3`    | wa |
+|  1:  |  `W3`    | wait 3 frames |
 |  2:  |  `_Π`   | switch to square wave |
 |  3:  |  `Δ6`   | change the wave's duty |
 |  4:  |  `>1`   | fade out slowly |
