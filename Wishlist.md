@@ -3,7 +3,7 @@
 - [ ] RPG/adventure
 - [ ] 3d air combat:  suggested code name, StarBox 8
 - [ ] doom-style FPS with raycasting
-- [ ] music player which can use user button input to change songs
+- [x] [music player](https://github.com/lowagner/bitbox-noisebox) which can use user button input to change songs
 - [ ] ?
 
 ### utilities / libraries
@@ -11,6 +11,7 @@
 - [ ] examples with newlib (need to define _sbrk etc.)
 - [ ] a "test" C++ example directory (using new, delete, etc.)
 - [ ] code to use a USB MIDI controller (like a USB piano)
+- [ ] ogg decoder (do we have enough RAM?) [see here for simple implementation](https://github.com/nothings/stb)
 - [ ] ?
 
 ### meta-games:
