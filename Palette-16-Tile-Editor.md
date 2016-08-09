@@ -21,13 +21,13 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | name | values | description |
 |------|--------|-----------------------|
 | break |  `04-64`  | ends the instrument commands early if the track position is less than the parameter.  64 quits always, since max track length is 64. |
-| side | `sh, L_, _R, LR` | puts audio output into left/right channels (or none, shh) |
+| side | `sh, L_, _R, LR` | puts audio output into left/right channels (or none, shh), or various values in between |
 | waveform | `∿, ∧∨, //, ..., #-, ...` | sine, triangle, saw, square, and various noise waveforms |
 | volume | `VX`, with `X=0-f` | sets instrument volume |
 | note | `C, C#, ..., Bb, B, C, ... Eb` | plays a note, second partial octave is shaded funny |
 | wait | `WX`, with `X=1-g` | pauses command evaluation for `X` frames (still plays notes if applicable) |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units |
-| fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
+| fade out | `>X`, with `X=1-g` | sets change-in-volume-over-time to `-X` units |
 | vibrato | `~X`, with `X=0-f` | smaller two bits of `X` (0,1,2,3) correspond to vibrato amplitude, second two bits (0,4,8,c) correspond to vibrato rate |
 | bend | `╯X`, with `X=0-7`, or `╮X` with `X=1-8` | frequency bends up `╯` or down `╮`, faster with increasing `X`. |
 | note inertia | `iX`, with `X=0-f` | the bigger `X` is, the more the instrument will slide between notes |
@@ -111,7 +111,7 @@ There are three main differences between the instrument and the track editor:
 | wait | `WX`, with `X=1-g` | pauses command evaluation for `X` ticks (still sounds last note if applicable) |
 | note and wait | `NX`, with `X=0-f` | hits a note relative to last previous note (0, 4, 8, c) -> (0, +1, +2, -1) semitones and then waits (0,1,2,3) -> (1, 2, 3, 4) ticks; e.g. 5 means play a note up from previous, and then wait 2 ticks. |
 | fade in | `<X`, with `X=0-f` | sets change-in-volume-over-time to `+X` units (1 unit of volume per tick) |
-| fade out | `>X`, with `X=0-f` | sets change-in-volume-over-time to `-X` units |
+| fade out | `>X`, with `X=1-g` | sets change-in-volume-over-time to `-X` units |
 | vibrato | `~X`, with `X=0-f` | the amplitude is set by the least significant two bits (0-3), and the rate is set by the most significant two bits (0, 4, 8, c). |
 | inertia | `iX`, with `X=0-f` | note slides |
 | transpose | `TX`, with `X=0-f` | GLOBAL transpose song.  `T0` resets to no transpose, anything else adds to `song_transpose` mod 12. |
