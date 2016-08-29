@@ -97,7 +97,7 @@ There are three main differences between the instrument and the track editor:
 
 1.  The smallest unit of time on a track is called a "tick".  You can't specify one note and then another in any shorter time than one tick (`W1` in between each note).  The actual duration of a tick depends on the song speed (if you want to sync things up with your instrument command waits).  The track length, like a measure length, is measured in how many of these ticks, from 4 to 64 (in steps of 4).
 
-2.  **IMPORTANT!**  When attempting to play notes, you need a nonzero track volume at the beginning of your track, for *all* tracks.  You may also want to set the octave using the commands below, and the instrument.  On the instrument editor, a default volume can be assumed, but on the track editor, it *must* be specified.
+2.  **IMPORTANT!**  When attempting to play notes, you need a nonzero track volume at the beginning of your track, for *all* tracks.  You may also want to set the octave using the commands below, and the instrument.  On the instrument editor, a default volume can be assumed, but on the track editor, it *must* be specified.*
 
 3.  There is room for 32 track commands as opposed to 16 instrument commands.  This means you can play up to 31 track notes (using the volume `V` command, then 31 `N` commands, see below).  If you need more, put fancy arpeggios/grooves in your instrument commands, and then use fewer track notes.
 
@@ -119,3 +119,6 @@ There are three main differences between the instrument and the track editor:
 | length | `LX`, with `X=1-g` | set track length to `4*X` ticks |
 | randomize | `RX` | randomizes the parameter of the next command based on `X`; possible values are filled in on `X`, with 0-3 on the bottom row (left-to-right), 4-7 on the next row up, then 8-11, then 12-15 on the top row |
 | jump | `JX`, with `X=0-u` | jump to track command `X` (steps by 2).  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
+
+
+*Technical consideration for point 2:  you don't *need* to put in a volume for any track beyond track 0, but you'll have to play from the beginning of the song to hear the track.  So it's useful to put a volume there for testing the track, but you can remove it later if you wish, since when playing the song the track volumes persist from one track to the next.
