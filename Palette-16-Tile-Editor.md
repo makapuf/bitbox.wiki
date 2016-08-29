@@ -34,8 +34,8 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | bitcrush | `◣X`, with `X=0-f` | crunches the sound a bit.  only values `X<=7` make sense. |
 | duty | `ΓX`, with `X=0-f` | sets the point at which pulse wave transitions from min to max (`X=8` is a square wave) |
 | duty delta | `ΔX`, with `X=0-f` | sets the change-in-duty-over-time to X units |
-| randomize | `RX`, with `X=0-f` | randomizes the parameter of the command at location `X` |
-| jump | `JX`, with `X=0-f` | jump to track command `X`.  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
+| randomize | `RX` | randomizes the next command's argument based on filled-in spots of `X` (numbers increase left-to-right then bottom-to-top); possible values are filled in on `X`, with 0-3 on the bottom row (left-to-right), 4-7 on the next row up, then 8-11, then 12-15 on the top row |
+| jump | `JX`, with `X=0-f` | jump to instrument command `X`.  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
 
 
 #### Example Instruments
@@ -58,12 +58,12 @@ The next instrument uses random wavefunctions to sound edgy and percussive:
 | position | command | description |
 |-----|---------|-------------|
 |  0:  |   `C`     | play a C note |
-|  1:  |  `∿`    | start with some arbitrary waveform |
-|  2:  |  `W7`   | wait for some amount of time |
-|  3:  |  `R1`   | randomize command 1 (the waveform) |
+|  1:  |  `R_`   | randomize next command, keep it melodic |
+|  2:  |  `∿`    | some arbitrary waveform |
+|  3:  |  `W7`   | wait for some amount of time |
 |  4:  |  `J0`   | jump back to command 0 |
 
-Homework:  change one parameter in the above instrument to make the "computer-blinky-noisey" sounds from early movies/shows with computers in the scene.  (Though you may also want to decrease the wait to make it sound like it's processing faster.)
+Homework:  change the above instrument to make the "computer-blinky-noisey" sounds from early movies/shows with computers in the scene.  (Though you may also want to decrease the wait to make it sound like it's processing faster.)
 
 The randomize command is an excellent command, and it can be applied to every other command (besides break).  It can even be applied to itself, or to another randomize command.
 
@@ -117,4 +117,5 @@ There are three main differences between the instrument and the track editor:
 | transpose | `TX`, with `X=0-f` | GLOBAL transpose song.  `T0` resets to no transpose, anything else adds to `song_transpose` mod 12. |
 | speed | `SX`, with `X=0-f` | set song speed (`song_speed = 16-X`), larger X is a faster song (smaller tick size) |
 | length | `LX`, with `X=1-g` | set track length to `4*X` ticks |
-| randomize | `RX`, with `X=0-v` | randomizes the parameter of the command at location `X` |
+| randomize | `RX` | randomizes the parameter of the next command based on the value of `X`; possible values are filled in on `X`, with 0-3 on the bottom row (left-to-right), 4-7 on the next row up, then 8-11, then 12-15 on the top row |
+| jump | `JX`, with `X=0-u` | jump to track command `X` (steps by 2).  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
