@@ -34,7 +34,7 @@ Also make sure to add some wait commands (e.g. `W4`) when changing waveforms or 
 | bitcrush | `◣X`, with `X=0-f` | crunches the sound a bit.  only values `X<=7` make sense. |
 | duty | `ΓX`, with `X=0-f` | sets the point at which pulse wave transitions from min to max (`X=8` is a square wave) |
 | duty delta | `ΔX`, with `X=0-f` | sets the change-in-duty-over-time to X units |
-| randomize | `RX` | randomizes the next command's argument based on filled-in spots of `X` (numbers increase left-to-right then bottom-to-top); possible values are filled in on `X`, with 0-3 on the bottom row (left-to-right), 4-7 on the next row up, then 8-11, then 12-15 on the top row |
+| randomize | `RX` | randomizes the next command's argument based on filled-in spots of `X`; possible values are filled in on `X`, with 0-3 on the bottom row (left-to-right), 4-7 on the next row up, then 8-11, then 12-15 on the top row |
 | jump | `JX`, with `X=0-f` | jump to instrument command `X`.  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
 
 
