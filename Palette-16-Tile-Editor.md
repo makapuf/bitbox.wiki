@@ -121,4 +121,4 @@ There are three main differences between the instrument and the track editor:
 | jump | `JX`, with `X=0-u` | jump to track command `X` (steps by 2).  make sure there's a wait (e.g. `W4`) between `X` and the jump point (if `X` is earlier) |
 
 
-*Technical consideration for point 2:  you don't *need* to put in a volume for any track beyond track 0, but you'll have to play from the beginning of the song to hear the track.  So it's useful to put a volume there for testing the track, but you can remove it later if you wish, since when playing the song the track volumes persist from one track to the next.
+\*Technical consideration for point 2:  you don't *need* to put in a volume for any track beyond track 0, but you'll have to play from the beginning of the song to hear the track.  So it's useful to put a volume there for testing the track, but you can remove it later if you wish, since when playing the song the track volumes persist from one track to the next.
