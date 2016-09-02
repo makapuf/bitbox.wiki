@@ -50,8 +50,13 @@ https://github.com/makapuf/bitbox-rapidball
 
 #### Snake  
 A snake-clone for the bitbox (one or two player):  
-<img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Help those people escape" width="320px" >  
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-snake/master/snake986.png" alt="Here be dragons" width="320px" >  
 https://github.com/lowagner/bitbox-snake  
+
+#### Tetris  
+A tetris-clone for the bitbox (one or two player):  
+<img src="https://raw.githubusercontent.com/lowagner/bitbox-tetris/master/DuelPlay.png" alt="With music, too." width="320px" >  
+https://github.com/lowagner/bitbox-tetris  
 
 
 Puzzle/challenge games
