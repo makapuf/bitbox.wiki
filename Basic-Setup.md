@@ -30,19 +30,19 @@ For a list of available games, see the [[Software Index]], and proceed as follow
 - When the game is said to be OK, press ```RESET```. 
 
 Now the game is in flash memory, and will play anytime you start the bitbox, even without the SD card in.
-Press RESET alone to reset the console, RESET+USER to put it in bootloading mode.
+Press `RESET` alone to reset the console, `RESET+USER` to put it in bootloading mode.
 7. Play game.
 
 8. GOTO 6.
 
 ## What if the second bootloader does not run ?
 
-The second bootloader is run from the SD card. Therefore it must be present (2nd_bootloader.bin) and working.
+The second bootloader is run from the SD card. Therefore it must be present (2nd_boot.bin) and working.
 
 If there is an issue, you'll see long and short blinks. 
 
 
-| Nb of Blinks | Long blinks (when) | Short blinks (what) |
+| # of Blinks | Long blinks (when) | Short blinks (what) |
 |--------------|--------------------|--------------------|
 | 1 | Mount SD card | A hard error occurred in the low level disk I/O layer |
 | 2 | Open bootloader file | Assertion failed |
