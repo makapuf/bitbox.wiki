@@ -12,10 +12,11 @@ OUTPUT
 INPUT
 ======
 - MIDI in (with optocouplers)
-- Interfacing with nice components (such as sensors, from accelerometers to  )
-- simple camera
-- simple input stage with contact elements
-- multiple
+- Interfacing with nice components (such as sensors, e.g. accelerometers)
+- Simple camera
+- [Microphone](https://www.sparkfun.com/products/12758)
+- Simple input stage with contact elements
+- multiple (??)
 
 I/O
 ====
