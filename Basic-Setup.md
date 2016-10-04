@@ -28,10 +28,8 @@ For a list of available games, see the [[Software Index]], and proceed as follow
 - Select the game you want, press the A button on the gamepad,
 - Wait while flashing and 
 - When the game is said to be OK, press ```RESET```. 
-
     Now the game is in flash memory, and will play anytime you start the bitbox, even without the SD card in.
-    Press `RESET` alone to reset the console, `RESET+USER` to put it in bootloading mode.
-
+    Press `RESET` alone to reset the console, `RESET+USER` to put it in bootloading mode.  
 7. Play game.
 
 8. GOTO 6.
