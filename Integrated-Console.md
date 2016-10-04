@@ -19,8 +19,8 @@ bitbox-related
 --------------
 
 Works in progress:
-- [0xff](https://github.com/makapuf/bitbox-0xff)
-- [16](https://github.com/lowagner/bitbox-16)
+- [[0xFF]]
+- [[16]]
 
 Either we can do a pico8 execution engine or do something like it for the bitbox.
 
