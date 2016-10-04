@@ -50,4 +50,4 @@ some "stretch" goals or possible rewards:
   * piezo speaker
   * ethernet
   * ambilight-style LED bar
-  * other ideas: [Custom Extensions]
+  * other ideas: [[Custom Extensions]]
