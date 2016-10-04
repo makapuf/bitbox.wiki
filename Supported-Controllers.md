@@ -18,4 +18,4 @@ Compatibility is pretty good!
 
 ## UEXT port
 
-TODO:  For a given UEXT device, it'd be cool to show an example game/program where it is used.
+See [[Custom Extensions]].
