@@ -50,4 +50,4 @@ some "stretch" goals or possible rewards:
   * piezo speaker
   * ethernet
   * ambilight-style LED bar
-  * other ideas [here](https://groups.google.com/d/msg/bitbox-console/NY-y84V9vkY/qUuqmP61UhkJ)
+  * other ideas: [Custom Extensions]
