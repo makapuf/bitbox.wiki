@@ -33,6 +33,10 @@ https://github.com/makapuf/bitbox-fmv
 <img src="http://3.bp.blogspot.com/-y4zqlWs6mj0/UtXGJvGEJ5I/AAAAAAAAAC4/5wqTpH3myj8/s1600/firemen.png" alt="Help those people escape" width="50%" height="50%">  
 https://github.com/makapuf/bitbox-fire  
 
+### Game & Watch Mario Bros 
+<img src="https://github.com/makapuf/bitbox-mariowatch/raw/master/screenshot.png?raw=true" alt="Again, Mario is to blame." >
+https://github.com/makapuf/bitbox-mariowatch
+
 #### Jump  
 Try to jump as high as you can, even into space:  
 <img src="http://3.bp.blogspot.com/-OqU0i42qvWE/Uj2ZLVveFeI/AAAAAAAAABw/nhNTq73NnK0/s1600/screenshot_intro.png" alt="Space jumper" width="50%" height="50%">  
