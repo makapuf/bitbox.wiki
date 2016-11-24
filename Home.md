@@ -17,6 +17,7 @@ Here are some tutorials to start with Bitbox programming:
  * [[Development Setup]]:  How to get a development setup going, both hardware and software wise.
  * [[Kernel Tutorial]]:  How to write a simple kernel/game.
  * [[Simple Modes]]:  How to use a Text Mode or Graphics Mode in your kernel/game.
+ * [[Bootloaders]]: How the bootloaders work 
 
 ## Helpful code tidbits
 
