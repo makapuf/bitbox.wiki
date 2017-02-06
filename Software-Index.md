@@ -112,7 +112,7 @@ https://github.com/makapuf/bitbox-mod
 https://github.com/makapuf/beatblocks	
 
 #### Tracker for chiptune engine  
-only missing load functionality on bitbox, but 100% on emulation:  
+<img src="https://github.com/pulkomandy/bitbox-chiptracker/blob/native/chiptracker.png" width="320px">  
 https://github.com/pulkomandy/bitbox-chiptracker
 
 Misc.
@@ -149,4 +149,3 @@ Multimodes, 3d modes, etc.:
 <img src="https://raw.githubusercontent.com/lowagner/bitbox-modes/master/wireframe3d/wireframe3d.png" width="320px">   
 https://github.com/lowagner/bitbox-modes
 	
-
