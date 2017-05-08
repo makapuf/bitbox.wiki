@@ -34,7 +34,7 @@ or
 
 ## Testing the compilation
 
-Get the sample bitbox SDK on the website, either via a `git clone https://github.com/makapuf/bitbox` or download the source and untar it.  Whatever directory you choose, do an `EXPORT BITBOX=/absolute/path/to/the/bitbox` in your .bashrc file, and make sure to `source ~/.bashrc` to add a BITBOX environment variable.
+Get the sample bitbox SDK on the website, either via a `git clone https://github.com/makapuf/bitbox` or download the source and untar it.  Whatever directory you choose, do an `export BITBOX=/absolute/path/to/the/bitbox` in your .bashrc file, and make sure to `source ~/.bashrc` to add a BITBOX environment variable.
 
 Then go to the kernel_test directory and then type `make`.  If successful, congratulations, you just built your first bitbox application!  If not, make sure you have all the necessary libraries/programs installed, and that `echo $BITBOX` displays the path to your bitbox SDK.
 
