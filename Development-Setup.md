@@ -1,4 +1,4 @@
-We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 15.04 Ubuntu, so adapt accordingly.
+We're going over the course of this tutorial to program and build a simple program for the bitbox console on ubuntu. I'm trying it on a 16.04 Ubuntu, so adapt accordingly.
 
 Please note that you can compile under [[Haiku OS|DevelopmentHaiku]] or even [[Windows|DevelopmentWindows]]
 
@@ -36,9 +36,11 @@ or
 
 Get the sample bitbox SDK on the website, either via a `git clone https://github.com/makapuf/bitbox` or download the source and untar it.  Whatever directory you choose, do an `export BITBOX=/absolute/path/to/the/bitbox` in your .bashrc file, and make sure to `source ~/.bashrc` to add a BITBOX environment variable.
 
-Then go to the kernel_test directory and then type `make`.  If successful, congratulations, you just built your first bitbox application!  If not, make sure you have all the necessary libraries/programs installed, and that `echo $BITBOX` displays the path to your bitbox SDK.
+Then do a `cd $BITBOX` and type `make`.  If successful, congratulations, you just built your first bitbox applications!  If not, make sure you have all the necessary libraries/programs installed, and that `echo $BITBOX` displays the path to your bitbox SDK.
 
-You will also notice in the root bitbox SDK directory:  the main files are under lib and headers, and each application has its own subdirectory.  You can compile other applications by entering them and typing `make`.
+The Bitbox applications make a 
+
+You will also notice in the root bitbox SDK directory:  the main files are under lib and kernel, and each application has its own subdirectory.  You can compile other applications by entering them and typing `make`.
 
 ## Bitbox emulation
 
