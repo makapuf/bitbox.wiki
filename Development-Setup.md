@@ -14,7 +14,7 @@ First, install some development tools; open a terminal and input
 ```bash
     sudo apt-get install build-essential
     sudo apt-get update
-    sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
+    sudo apt-get install gcc-arm-embedded
     sudo apt-get install libsdl1.2-dev
 ```
 The last one is useful for creating the emulated versions of your games/kernels.
