@@ -4,10 +4,15 @@ first, ensure your toolkit is all OK and that you can upload a premade game, or 
 
 The main hw functions are exposed through drivers, named kernels. They are very simple hardware interfaces, and can be completed by engines which will give you tiles, sprites, ... all of those extra features are not in a kernel. note : currently there's only one kernel, which can drive the gamepad, video 640x480@60fps, and sound.
 
-You will have to compile the kernel within your game (it's tiny, made of a few .c / .h files)
-The main interface to the kernel in the kernel.h file.
+The kernel interface is also implemented by other kernels : SDL based for PC under linux, test kernel for headless build tests or bitbox micro. 
 
-The kernel will run the main loop, your game will not have access to it.
+You will have to compile the kernel within your game (it's tiny, made of a few .c / .h files, depending on how much you want to support eg sdio, usb), configured fromthe makefile of your game.
+The main interface to the kernel is the kernel.h file. 
+
+There will be mostly two main "threads" (those are not really threads but interrupt handlers) : a graphics line thread
+
+The kernel will run the main loop, your game will not have access to it. If you want to, just redefine main()
+
 the kernel API exposes the following main elements in kernel.h (as a C library) :
 
  * a game_init call back :
@@ -17,12 +22,14 @@ Initialize everything on your game, setup variables ...
  * a game_frame callback
   do what is needed every frame, like getting user input, moving sprites x/y/frame , .... , using the global integer "frame".
 
+Note that if you redefine main(), you can do whatever you'd like. Just wait for the next frame when you need to with the wait_vsync(number of frames) function.
+
 There, we will be reading the joystick and updating two variables x and y.
 
  * a global variable "gamepad1"
   the gamepad is simply an uint16, with 1 bit for each button. There are macros to check if a key is pressed or not.
 
- * a void game_line (void) callback
+ * a void graph_line (void) callback
  * uint16_t draw_buffer[641]
  * line : an int
 
@@ -71,7 +78,7 @@ void game_frame()
 
 and now that our scene is ready (ie we have x and y :) we will display it : that's for the game_line callback which will be outputting VGA lines.
 ```c
-void game_line()
+void graph_line()
 // called from VGA kernel
 {   
     // clear the line with a repeating red/black gradient
