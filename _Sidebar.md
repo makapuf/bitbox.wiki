@@ -1,16 +1,12 @@
-* [[Home]]
+[[Home]]
 
-# Info
+[[Software Index]]
+[[Basic Setup]]
+[[Supported Controllers]]
+[[Hardware]] 
 
- * [[Software Index]]
- * [[Basic Setup]]
- * [[Supported Controllers]]
- * [[Hardware]] 
-
-# Tutorials 
-
- * [[Development Setup]]
- * [[Kernel Tutorial]]
- * [[Simple Modes]]
- * [[Bootloaders]]
+[[Development Setup]]
+[[Kernel Tutorial]]
+[[Simple Modes]]
+[[Bootloaders]]
 
