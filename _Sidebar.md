@@ -1,8 +1,7 @@
-* [[Home]]
 
+* [[Home]]
 * [[Software Index]]
 * [[Basic Setup]]
-* [[Supported Controllers]]
 * [[Hardware]] 
 
 * [[Development Setup]]
