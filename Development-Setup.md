@@ -2,7 +2,7 @@ We're going over the course of this tutorial to program and build a simple progr
 
 Please note that you can compile under [[Haiku OS|DevelopmentHaiku]] or even [[Windows|DevelopmentWindows]]
 
-# Compiler setup
+# Compiler setup, dependencies
 
 We're going to get a build environment to compile to ARM Cortex M4 bare metal, including the compiler, the libraries and a command line debugger.
 
@@ -11,17 +11,15 @@ First, make sure that the standard `gcc` / `make` / ... are present for your com
 Next, we're going to install a cross compiler, namely a version of GCC running on the PC but targeted at our console, with no OS or libs to use. We're going to use the excellent work done by the gcc arm embedded team, which makes the process a breeze.  It's already in the mainstream Ubuntu repositories.
 
 First, install some development tools; open a terminal and input
+
 ```bash
-    sudo apt-get install build-essential
     sudo apt-get update
-    sudo apt-get install gcc-arm-embedded
+    sudo apt-get install build-essential git
+    sudo apt-get install arm-gcc-none-eabi
+    sudo apt-get install python-imaging # or alternatively, apt install python pip ; pip install pillow
     sudo apt-get install libsdl1.2-dev
 ```
 The last one is useful for creating the emulated versions of your games/kernels.
-
-Alternatively, using this PPA https://launchpad.net/~terry.guo/+archive/ubuntu/gcc-arm-embedded is generally more recent (edit: not anymore. the binaries are now stored at ARM)
-
-
 
 ## Testing the compilation
 
