@@ -23,11 +23,9 @@ The last one is useful for creating the emulated versions of your games/kernels.
 
 ## Testing the compilation
 
-Get the sample bitbox SDK on the website, either via a `git clone https://github.com/makapuf/bitbox` or download the source and untar it.  Whatever directory you choose, do an `export BITBOX=/absolute/path/to/the/bitbox` in your .bashrc file, and make sure to `source ~/.bashrc` to add a BITBOX environment variable.
+Get the sample bitbox SDK on the website, either via a `git clone https://github.com/makapuf/bitbox --recursive` or download the source and untar it.  Whatever directory you choose, do an `export BITBOX=/absolute/path/to/the/bitbox` in your .bashrc file, and make sure to `source ~/.bashrc` to add a BITBOX environment variable.
 
 Then do a `cd $BITBOX` and type `make`.  If successful, congratulations, you just built your first bitbox applications!  If not, make sure you have all the necessary libraries/programs installed, and that `echo $BITBOX` displays the path to your bitbox SDK.
-
-The Bitbox applications make a 
 
 You will also notice in the root bitbox SDK directory:  the main files are under lib and kernel, and each application has its own subdirectory.  You can compile other applications by entering them and typing `make`.
 
