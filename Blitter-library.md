@@ -94,22 +94,12 @@ The input of this script can be :
 
 ## Tilemap
 
-## Surface
+Tilemaps can represent big objects in few characters by tiling small elements. 
 
-The *surface* type is a 16-color, palette-enabled, opaque, writeable data. 
-It can be painted on and displayed with specific zooms / distortions.
+A tilemap is typically made of :
+- 4 tilesets, which is a collection of 8x8 little squares
+- a tilemap, which represents indices of tiles in a tileset. A reference is a u16 : tilset:2<<12 | tile_index.
 
-## BTC4
-
-This surface is a btc-compressed surface, mostly used for compressing photos and movies.
-
-scale_2X
-
-## Specifying your own objects
-
-Sometimes you will have to specify your own objects.
-
-Here, we will re-implement the Solid color object.
 
 ## Assets 
 ### Tilesets
@@ -123,9 +113,33 @@ The complete file format for exporting
 (tbc, either a file or a .c file)
 Objects referenced (using external tilesheets) in the will be exported after the tilemaps. The format used for exporting those is defined in the tilemap. 
 
-An X-macro header is generated as part of the export on stdout.
+An X-macro header is generated as part of the export on stdout for each object.
 The object is a .ref file with the same name as the 
 
-To load it, you can use load_refs() with three callbacks : 
-- get_reference()
-- get_group()
+## Surface
+
+The *surface* type is a 4bpp/16 color, palette-enabled, opaque, (potentially) writeable data. 
+Pixels are not compressed, so a 320x200 buffer will take 32k of memory (but it can be smaller).
+
+It can be displayed with specific zooms / distortions.
+
+Drawing (on R/W surfaces)
+
+- draw_pixel : paint a pixel on screen
+- draw_text : draws text with a given font on surface
+- draw_bmp () : draws a bmp file to surface /!\ updating the surface palette
+- draw_line : draw a line 
+- draw_rect : draw a rectangle
+- draw_poly : draws a polygon
+
+## BTC4
+
+This surface is a btc-compressed surface, mostly used for compressing photos and movies.
+
+scale_2X
+
+## Specifying your own objects
+
+Sometimes you will have to specify your own objects.
+
+Here, we will re-implement the Solid color object.
